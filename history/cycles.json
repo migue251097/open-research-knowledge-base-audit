@@ -93,6 +93,7 @@
       "automatic": false,
       "added_reference_ids": [],
       "modified_reference_ids": [
+        "REF-0005",
         "REF-0006"
       ],
       "duplicates_or_problems": [
@@ -104,6 +105,37 @@
         "references.json schema 2.2",
         "notes/REF-0005-nist-sp-800-207.md",
         "notes/REF-0006-flexible-zero-trust-iiot.md"
+      ],
+      "modified_files": [
+        "README.md",
+        "history/cycles.json",
+        "history/cycles.md",
+        "notes/REF-0005-nist-sp-800-207.md",
+        "notes/REF-0006-flexible-zero-trust-iiot.md",
+        "references.json"
+      ]
+    },
+    {
+      "id": "cycle-0005-audit-closure-v2.2",
+      "date": "2026-12-15",
+      "type": "audit_consistency_closure",
+      "automatic": false,
+      "added_reference_ids": [],
+      "modified_reference_ids": [],
+      "modified_files": [
+        "history/cycles.json",
+        "history/cycles.md",
+        "reference-schema.json"
+      ],
+      "duplicates_or_problems": [
+        "reference-schema.json title declared v2.1 while references.json declared schema_version 2.2",
+        "cycle-0004 modified_reference_ids omitted REF-0005 despite its note punctuation correction"
+      ],
+      "discarded_or_not_promoted": [],
+      "evidence": [
+        "reference-schema.json",
+        "history/cycles.json",
+        "history/cycles.md"
       ]
     }
   ]

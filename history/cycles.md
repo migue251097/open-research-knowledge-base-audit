@@ -34,4 +34,15 @@
 - No fue un ciclo automático ni programado.
 - Se corrigió `observations` de REF-0006 para reflejar el estudio parcial por secciones y su nota trazable.
 - Se eliminaron los puntos duplicados al final de las líneas «Copia conservada» en las notas REF-0005 y REF-0006.
+- Referencias modificadas: REF-0005 y REF-0006, por la corrección de puntuación en sus notas; en `references.json` solo cambió el registro REF-0006 y la versión del esquema.
+- Archivos modificados frente a v2.1: `README.md`, `history/cycles.json`, `history/cycles.md`, `notes/REF-0005-nist-sp-800-207.md`, `notes/REF-0006-flexible-zero-trust-iiot.md` y `references.json`.
 - No se modificaron los documentos originales, la evidencia raw ni sus hashes.
+
+
+## cycle-0005-audit-closure-v2.2 — cierre de auditoría, 2026-12-15
+
+- No fue un ciclo automático ni programado.
+- Se actualizó el título de `reference-schema.json` de v2.1 a v2.2, en coherencia con `references.json`.
+- Se corrigió el registro de `cycle-0004-corrections-v2.2`: referencias modificadas REF-0005 y REF-0006, con lista explícita de archivos modificados frente a v2.1.
+- Archivos modificados en este cierre: `history/cycles.json`, `history/cycles.md` y `reference-schema.json`.
+- No se modificó contenido académico, documentos PDF ni evidencia raw.

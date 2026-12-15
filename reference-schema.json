@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Open Research reference v2.1",
+  "title": "Open Research reference v2.2",
   "type": "object",
   "required": [
     "schema_version",
