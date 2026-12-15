@@ -1,0 +1,17 @@
+{
+  "cycle": "cycle-0001",
+  "queried_at": "2026-12-15",
+  "important_limitation": "Estos archivos conservan exactamente las respuestas JSON devueltas por las herramientas de Open Research MCP. El servidor normaliza respuestas de OpenAlex, Crossref y Open Library; no son los payloads crudos sin procesar de cada API upstream.",
+  "files": [
+    {
+      "path": "raw/cycle-0001/mcp-initial-searches.json",
+      "bytes": 55921,
+      "sha256": "a40ba897346edcc341189f3ff5804c859bc4afe724cd3fbcc0b83720e57fe229"
+    },
+    {
+      "path": "raw/cycle-0001/mcp-verification.json",
+      "bytes": 21868,
+      "sha256": "a31ef3b838ce48c0d001ba06d45479c360af3620e8888f38cfc57ffad8873f89"
+    }
+  ]
+}

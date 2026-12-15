@@ -1,0 +1,1627 @@
+{
+  "date": "2026-12-15",
+  "calls": [
+    {
+      "tool": "list-tools",
+      "arguments": null,
+      "result": {
+        "tools": [
+          {
+            "name": "search_academic",
+            "description": "Search academic works in OpenAlex and Crossref.\n\n    Returns titles, authors, dates, DOI and open-access links where the\n    source explicitly reports them. Metadata only; no article download.\n    ",
+            "inputSchema": {
+              "properties": {
+                "query": {
+                  "title": "Query",
+                  "type": "string"
+                },
+                "limit": {
+                  "default": 8,
+                  "title": "Limit",
+                  "type": "integer"
+                },
+                "year_from": {
+                  "anyOf": [
+                    {
+                      "type": "integer"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ],
+                  "default": null,
+                  "title": "Year From"
+                },
+                "open_access_only": {
+                  "default": false,
+                  "title": "Open Access Only",
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "query"
+              ],
+              "title": "search_academicArguments",
+              "type": "object"
+            }
+          },
+          {
+            "name": "search_books",
+            "description": "Search the Open Library catalog by title, author, subject or ISBN.\n\n    Returns bibliographic metadata and catalog links only.\n    ",
+            "inputSchema": {
+              "properties": {
+                "query": {
+                  "title": "Query",
+                  "type": "string"
+                },
+                "limit": {
+                  "default": 10,
+                  "title": "Limit",
+                  "type": "integer"
+                },
+                "language": {
+                  "anyOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ],
+                  "default": null,
+                  "title": "Language"
+                }
+              },
+              "required": [
+                "query"
+              ],
+              "title": "search_booksArguments",
+              "type": "object"
+            }
+          },
+          {
+            "name": "lookup_isbn",
+            "description": "Look up a book edition by ISBN using Open Library.\n\n    Metadata only; no book download.\n    ",
+            "inputSchema": {
+              "properties": {
+                "isbn": {
+                  "title": "Isbn",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "isbn"
+              ],
+              "title": "lookup_isbnArguments",
+              "type": "object"
+            }
+          },
+          {
+            "name": "lookup_doi",
+            "description": "Retrieve scholarly publication metadata by DOI from Crossref.",
+            "inputSchema": {
+              "properties": {
+                "doi": {
+                  "title": "Doi",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "doi"
+              ],
+              "title": "lookup_doiArguments",
+              "type": "object"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "tool": "search_academic",
+      "arguments": {
+        "query": "large language models survey",
+        "limit": 5,
+        "year_from": 2023
+      },
+      "result": {
+        "query": "large language models survey",
+        "count": 10,
+        "results": [
+          {
+            "source": "OpenAlex",
+            "title": "Software Testing With Large Language Models: Survey, Landscape, and Vision",
+            "authors": [
+              "Junjie Wang",
+              "Yuchao Huang",
+              "Chunyang Chen",
+              "Zhe Liu",
+              "Song Wang",
+              "Qing Wang"
+            ],
+            "year": 2024,
+            "doi": "https://doi.org/10.1109/tse.2024.3368208",
+            "type": "article",
+            "open_access": true,
+            "open_access_url": "http://arxiv.org/abs/2307.07221",
+            "landing_page_url": "https://doi.org/10.1109/tse.2024.3368208",
+            "cited_by": 1189,
+            "record_url": "https://openalex.org/W4391974543"
+          },
+          {
+            "source": "OpenAlex",
+            "title": "Evolutionary Computation in the Era of Large Language Model: Survey and Roadmap",
+            "authors": [
+              "Xingyu Wu",
+              "Sheng-Hao Wu",
+              "Jibin Wu",
+              "Liang Feng",
+              "Kay Chen Tan"
+            ],
+            "year": 2024,
+            "doi": "https://doi.org/10.1109/tevc.2024.3506731",
+            "type": "article",
+            "open_access": true,
+            "open_access_url": "http://arxiv.org/abs/2401.10034",
+            "landing_page_url": "https://doi.org/10.1109/tevc.2024.3506731",
+            "cited_by": 349,
+            "record_url": "https://openalex.org/W4404788800"
+          },
+          {
+            "source": "OpenAlex",
+            "title": "Automatically Correcting Large Language Models: Surveying the Landscape of Diverse Automated Correction Strategies",
+            "authors": [
+              "Liangming Pan",
+              "Michael Saxon",
+              "Wenda Xu",
+              "Deepak Nathani",
+              "Xinyi Wang",
+              "William Yang Wang"
+            ],
+            "year": 2024,
+            "doi": "https://doi.org/10.1162/tacl_a_00660",
+            "type": "article",
+            "open_access": true,
+            "open_access_url": "https://doi.org/10.1162/tacl_a_00660",
+            "landing_page_url": "https://doi.org/10.1162/tacl_a_00660",
+            "cited_by": 579,
+            "record_url": "https://openalex.org/W4396665924"
+          },
+          {
+            "source": "OpenAlex",
+            "title": "Representation Engineering for Large-Language Models: Survey and Research Challenges",
+            "authors": [
+              "Łukasz Bartoszcze",
+              "Sarthak Munshi",
+              "Bryan Sukidi",
+              "Jennifer Yen",
+              "Zejia Yang",
+              "David Williams-King"
+            ],
+            "year": 2025,
+            "doi": "https://doi.org/10.48550/arxiv.2502.17601",
+            "type": "preprint",
+            "open_access": true,
+            "open_access_url": "http://arxiv.org/abs/2502.17601",
+            "landing_page_url": "http://arxiv.org/abs/2502.17601",
+            "cited_by": 69,
+            "record_url": "https://openalex.org/W4415186479"
+          },
+          {
+            "source": "OpenAlex",
+            "title": "ChatGPT Alternative Solutions: Large Language Models Survey",
+            "authors": [
+              "Hanieh Alipour",
+              "Nick Pendar",
+              "Kohinoor Roy"
+            ],
+            "year": 2024,
+            "doi": "https://doi.org/10.48550/arxiv.2403.14469",
+            "type": "preprint",
+            "open_access": true,
+            "open_access_url": "http://arxiv.org/abs/2403.14469",
+            "landing_page_url": "http://arxiv.org/abs/2403.14469",
+            "cited_by": 19,
+            "record_url": "https://openalex.org/W6929317807"
+          },
+          {
+            "source": "Crossref",
+            "title": "Multimodal Large Language Models : A Survey",
+            "authors": [
+              "Meet Ashokkumar Joshi"
+            ],
+            "year": 2025,
+            "doi": "10.2139/ssrn.5314015",
+            "type": "posted-content",
+            "record_url": "https://doi.org/10.2139/ssrn.5314015",
+            "container": null
+          },
+          {
+            "source": "Crossref",
+            "title": "Large Language Models in Drug Discovery: A Survey",
+            "authors": [
+              "Raghad AbuNasser"
+            ],
+            "year": 2024,
+            "doi": "10.26434/chemrxiv-2024-fmf9k",
+            "type": "posted-content",
+            "record_url": "https://doi.org/10.26434/chemrxiv-2024-fmf9k",
+            "container": null
+          },
+          {
+            "source": "Crossref",
+            "title": "Exploring Large Language Models in Information Systems: A Survey",
+            "authors": [
+              "Filippo Bianchini",
+              "Matteo Marinacci"
+            ],
+            "year": 2025,
+            "doi": "10.1007/978-3-031-92285-5_5",
+            "type": "book-chapter",
+            "record_url": "https://doi.org/10.1007/978-3-031-92285-5_5",
+            "container": "Engineering Information Systems with Large Language Models"
+          },
+          {
+            "source": "Crossref",
+            "title": "Beyond Tokens: A Survey on Decoding Methods for Large Language Models and Large Vision-Language Models",
+            "authors": [
+              "Haoran Wang",
+              "Xiongxiao Xu",
+              "Philip S Yu",
+              "Kai Shu"
+            ],
+            "year": 2025,
+            "doi": "10.36227/techrxiv.174495300.03784996/v1",
+            "type": "posted-content",
+            "record_url": "https://doi.org/10.36227/techrxiv.174495300.03784996/v1",
+            "container": null
+          },
+          {
+            "source": "Crossref",
+            "title": "A Survey on Large Language Models for Hardware Description Language Generation",
+            "authors": [
+              "Ce Guo"
+            ],
+            "year": 2026,
+            "doi": "10.2139/ssrn.6990301",
+            "type": "posted-content",
+            "record_url": "https://doi.org/10.2139/ssrn.6990301",
+            "container": null
+          }
+        ]
+      }
+    },
+    {
+      "tool": "search_academic",
+      "arguments": {
+        "query": "retrieval augmented generation survey",
+        "limit": 5,
+        "year_from": 2023
+      },
+      "result": {
+        "query": "retrieval augmented generation survey",
+        "count": 10,
+        "results": [
+          {
+            "source": "OpenAlex",
+            "title": "Graph Retrieval-Augmented Generation: A Survey",
+            "authors": [
+              "Boci Peng",
+              "Yun Zhu",
+              "Yongchao Liu",
+              "Xiaohe Bo",
+              "Haizhou Shi",
+              "Chuntao Hong"
+            ],
+            "year": 2025,
+            "doi": "https://doi.org/10.1145/3777378",
+            "type": "article",
+            "open_access": true,
+            "open_access_url": "http://arxiv.org/abs/2408.08921",
+            "landing_page_url": "https://doi.org/10.1145/3777378",
+            "cited_by": 1074,
+            "record_url": "https://openalex.org/W4416379250"
+          },
+          {
+            "source": "OpenAlex",
+            "title": "Evaluation of Retrieval-Augmented Generation: A Survey",
+            "authors": [
+              "Hao Yu",
+              "Aoran Gan",
+              "Kai Zhang",
+              "Shiwei Tong",
+              "Qi Liu",
+              "Zhaofeng Liu"
+            ],
+            "year": 2025,
+            "doi": "https://doi.org/10.1007/978-981-96-1024-2_8",
+            "type": "conference-paper",
+            "open_access": true,
+            "open_access_url": "http://arxiv.org/abs/2405.07437",
+            "landing_page_url": "https://doi.org/10.1007/978-981-96-1024-2_8",
+            "cited_by": 596,
+            "record_url": "https://openalex.org/W4406771321"
+          },
+          {
+            "source": "OpenAlex",
+            "title": "Retrieval-Augmented Generation for AI-Generated Content: A Survey",
+            "authors": [
+              "Penghao Zhao",
+              "Hailin Zhang",
+              "Qinhan Yu",
+              "Zhengren Wang",
+              "Yunteng Geng",
+              "Fangcheng Fu"
+            ],
+            "year": 2026,
+            "doi": "https://doi.org/10.1007/s41019-025-00335-5",
+            "type": "review",
+            "open_access": true,
+            "open_access_url": "https://doi.org/10.1007/s41019-025-00335-5",
+            "landing_page_url": "https://doi.org/10.1007/s41019-025-00335-5",
+            "cited_by": 1048,
+            "record_url": "https://openalex.org/W7118085507"
+          },
+          {
+            "source": "OpenAlex",
+            "title": "Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG",
+            "authors": [
+              "Aditi Singh",
+              "Abul Ehtesham",
+              "Saket Kumar",
+              "Tala Talaei Khoei",
+              "Athanasios V. Vasilakos"
+            ],
+            "year": 2025,
+            "doi": "https://doi.org/10.48550/arxiv.2501.09136",
+            "type": "preprint",
+            "open_access": true,
+            "open_access_url": "http://arxiv.org/abs/2501.09136",
+            "landing_page_url": "http://arxiv.org/abs/2501.09136",
+            "cited_by": 751,
+            "record_url": "https://openalex.org/W4406542750"
+          },
+          {
+            "source": "OpenAlex",
+            "title": "A Survey of Multimodal Retrieval-Augmented Generation",
+            "authors": [
+              "Lang Mei",
+              "Siyu Mo",
+              "Zhihan Yang",
+              "Chong Chen"
+            ],
+            "year": 2025,
+            "doi": "https://doi.org/10.48550/arxiv.2504.08748",
+            "type": "preprint",
+            "open_access": true,
+            "open_access_url": "http://arxiv.org/abs/2504.08748",
+            "landing_page_url": "http://arxiv.org/abs/2504.08748",
+            "cited_by": 142,
+            "record_url": "https://openalex.org/W4415152171"
+          },
+          {
+            "source": "Crossref",
+            "title": "From Retrieval to Action: A Survey of Agentic Retrieval-augmented Generation",
+            "authors": [
+              "Muhammad Raheel Anwar"
+            ],
+            "year": 2026,
+            "doi": "10.2139/ssrn.7428138",
+            "type": "posted-content",
+            "record_url": "https://doi.org/10.2139/ssrn.7428138",
+            "container": null
+          },
+          {
+            "source": "Crossref",
+            "title": "Master Retrieval-Augmented Generation (RAG) Systems",
+            "authors": [],
+            "year": 2024,
+            "doi": "10.5040/9781350865778",
+            "type": "other",
+            "record_url": "https://doi.org/10.5040/9781350865778",
+            "container": "Master Retrieval-Augmented Generation (RAG) Systems"
+          },
+          {
+            "source": "Crossref",
+            "title": "Retrieval-Augmented Generation",
+            "authors": [
+              "Charles Liu"
+            ],
+            "year": 2025,
+            "doi": "10.31224/5781",
+            "type": "posted-content",
+            "record_url": "https://doi.org/10.31224/5781",
+            "container": null
+          },
+          {
+            "source": "Crossref",
+            "title": "Retrieval Augmented Generation Techniques for Processing Multi-Format Documents: A Comprehensive Survey",
+            "authors": [
+              "Seetaram Rao Rayarao"
+            ],
+            "year": 2025,
+            "doi": "10.22541/au.175216954.43338458/v1",
+            "type": "posted-content",
+            "record_url": "https://doi.org/10.22541/au.175216954.43338458/v1",
+            "container": null
+          },
+          {
+            "source": "Crossref",
+            "title": "Graph Retrieval-Augmented Generation for Large Language Models: A Survey",
+            "authors": [
+              "Tyler Procko",
+              "Omar Ochoa"
+            ],
+            "year": 2024,
+            "doi": "10.2139/ssrn.4895062",
+            "type": "posted-content",
+            "record_url": "https://doi.org/10.2139/ssrn.4895062",
+            "container": null
+          }
+        ]
+      }
+    },
+    {
+      "tool": "search_academic",
+      "arguments": {
+        "query": "zero trust architecture cybersecurity",
+        "limit": 5,
+        "year_from": 2020
+      },
+      "result": {
+        "query": "zero trust architecture cybersecurity",
+        "count": 10,
+        "results": [
+          {
+            "source": "OpenAlex",
+            "title": "Managing the Adoption and Implementation of Zero Trust Architecture Cybersecurity: Overcoming Organizational, Cultural, and Compliance Challenges",
+            "authors": [
+              "Noble Worlanyo Antwi"
+            ],
+            "year": 2025,
+            "doi": "https://doi.org/10.4018/979-8-3373-4862-9.ch010",
+            "type": "book-chapter",
+            "open_access": false,
+            "open_access_url": null,
+            "landing_page_url": "https://doi.org/10.4018/979-8-3373-4862-9.ch010",
+            "cited_by": 5,
+            "record_url": "https://openalex.org/W4411259770"
+          },
+          {
+            "source": "OpenAlex",
+            "title": "Flexible zero trust architecture for the cybersecurity of industrial IoT infrastructures",
+            "authors": [
+              "Claudio Zanasi",
+              "Silvio Russo",
+              "Michele Colajanni"
+            ],
+            "year": 2024,
+            "doi": "https://doi.org/10.1016/j.adhoc.2024.103414",
+            "type": "article",
+            "open_access": true,
+            "open_access_url": "https://doi.org/10.1016/j.adhoc.2024.103414",
+            "landing_page_url": "https://doi.org/10.1016/j.adhoc.2024.103414",
+            "cited_by": 191,
+            "record_url": "https://openalex.org/W4391649861"
+          },
+          {
+            "source": "OpenAlex",
+            "title": "The Role of Zero Trust Architecture in Modern Cybersecurity: Integration with IAM and Emerging Technologies",
+            "authors": [
+              "Wilson Leite Rebouças Filho"
+            ],
+            "year": 2025,
+            "doi": "https://doi.org/10.34117/bjdv11n1-060",
+            "type": "article",
+            "open_access": true,
+            "open_access_url": "https://doi.org/10.34117/bjdv11n1-060",
+            "landing_page_url": "https://doi.org/10.34117/bjdv11n1-060",
+            "cited_by": 194,
+            "record_url": "https://openalex.org/W4406385285"
+          },
+          {
+            "source": "OpenAlex",
+            "title": "Advancing zero trust architecture with AI and data science for enterprise cybersecurity frameworks",
+            "authors": [
+              "Blessing Austin-Gabriel",
+              "Nurudeen Yemi Hussain",
+              "Adebimpe Bolatito Ige",
+              "Peter Adeyemo Adepoju",
+              "Olukunle Oladipupo Amoo",
+              "Adeoye Idowu Afolabi"
+            ],
+            "year": 2021,
+            "doi": "https://doi.org/10.53022/oarjet.2021.1.1.0107",
+            "type": "article",
+            "open_access": true,
+            "open_access_url": "https://doi.org/10.53022/oarjet.2021.1.1.0107",
+            "landing_page_url": "https://doi.org/10.53022/oarjet.2021.1.1.0107",
+            "cited_by": 166,
+            "record_url": "https://openalex.org/W4405628066"
+          },
+          {
+            "source": "OpenAlex",
+            "title": "Exploring Effective Zero Trust Architecture for Defense Cybersecurity: A Study",
+            "authors": [
+              "Youngho Kim",
+              "Seon-Gyoung Sohn",
+              "Kyeong Tae Kim",
+              "Hae Sook Jeon",
+              "Sang-Min Lee",
+              "Yunkyung Lee"
+            ],
+            "year": 2024,
+            "doi": "https://doi.org/10.3837/tiis.2024.09.011",
+            "type": "article",
+            "open_access": true,
+            "open_access_url": "https://doi.org/10.3837/tiis.2024.09.011",
+            "landing_page_url": "https://doi.org/10.3837/tiis.2024.09.011",
+            "cited_by": 36,
+            "record_url": "https://openalex.org/W4403139696"
+          },
+          {
+            "source": "Crossref",
+            "title": "Zero Trust Architecture for Enterprise Cybersecurity",
+            "authors": [
+              "Nitin Bodade"
+            ],
+            "year": 2026,
+            "doi": "10.2139/ssrn.6962724",
+            "type": "posted-content",
+            "record_url": "https://doi.org/10.2139/ssrn.6962724",
+            "container": null
+          },
+          {
+            "source": "Crossref",
+            "title": "Zero-trust Architecture for Modern Cybersecurity",
+            "authors": [
+              "David Adedoyin"
+            ],
+            "year": 2026,
+            "doi": "10.2139/ssrn.7535861",
+            "type": "posted-content",
+            "record_url": "https://doi.org/10.2139/ssrn.7535861",
+            "container": null
+          },
+          {
+            "source": "Crossref",
+            "title": "Zero Trust Architecture: Revolutionizing Cybersecurity for Modern Digital Environments",
+            "authors": [
+              "Anuj Arora"
+            ],
+            "year": 2025,
+            "doi": "10.2139/ssrn.5268151",
+            "type": "posted-content",
+            "record_url": "https://doi.org/10.2139/ssrn.5268151",
+            "container": null
+          },
+          {
+            "source": "Crossref",
+            "title": "Implementing Zero Trust Cybersecurity Architecture in Large Scale IoT Deployments",
+            "authors": [
+              "Dharnisha Narasappa"
+            ],
+            "year": 2025,
+            "doi": "10.5220/0014192400004932",
+            "type": "proceedings-article",
+            "record_url": "https://doi.org/10.5220/0014192400004932",
+            "container": "Proceedings of the 1st International Conference on Intelligent Methods and Advanced Computer Scientific Innovations"
+          },
+          {
+            "source": "Crossref",
+            "title": "The Evolving Role of Zero Trust Architecture in Modern Cybersecurity",
+            "authors": [
+              "Sabbir Ahmed Khan"
+            ],
+            "year": 2025,
+            "doi": "10.2139/ssrn.5410306",
+            "type": "posted-content",
+            "record_url": "https://doi.org/10.2139/ssrn.5410306",
+            "container": null
+          }
+        ]
+      }
+    },
+    {
+      "tool": "search_academic",
+      "arguments": {
+        "query": "software supply chain security",
+        "limit": 5,
+        "year_from": 2022
+      },
+      "result": {
+        "query": "software supply chain security",
+        "count": 10,
+        "results": [
+          {
+            "source": "OpenAlex",
+            "title": "Research Directions in Software Supply Chain Security",
+            "authors": [
+              "Laurie A. Williams",
+              "Giacomo Benedetti",
+              "Sivana Hamer",
+              "Ranindya Paramitha",
+              "Imranur Rahman",
+              "Mahzabin Tamanna"
+            ],
+            "year": 2025,
+            "doi": "https://doi.org/10.1145/3714464",
+            "type": "article",
+            "open_access": false,
+            "open_access_url": null,
+            "landing_page_url": "https://doi.org/10.1145/3714464",
+            "cited_by": 175,
+            "record_url": "https://openalex.org/W4406866500"
+          },
+          {
+            "source": "OpenAlex",
+            "title": "What is Software Supply Chain Security?",
+            "authors": [
+              "Marcela S. Melara",
+              "Mic Bowman"
+            ],
+            "year": 2022,
+            "doi": "https://doi.org/10.48550/arxiv.2209.04006",
+            "type": "preprint",
+            "open_access": true,
+            "open_access_url": "http://arxiv.org/abs/2209.04006",
+            "landing_page_url": "http://arxiv.org/abs/2209.04006",
+            "cited_by": 20,
+            "record_url": "https://openalex.org/W4295356680"
+          },
+          {
+            "source": "OpenAlex",
+            "title": "Software Supply-Chain Security: Issues and Countermeasures",
+            "authors": [
+              "Badis Hammi",
+              "Sherali Zeadally"
+            ],
+            "year": 2023,
+            "doi": "https://doi.org/10.1109/mc.2023.3273491",
+            "type": "article",
+            "open_access": true,
+            "open_access_url": "https://hal.science/hal-04400976",
+            "landing_page_url": "https://doi.org/10.1109/mc.2023.3273491",
+            "cited_by": 48,
+            "record_url": "https://openalex.org/W4382931355"
+          },
+          {
+            "source": "OpenAlex",
+            "title": "Software supply chain security: a systematic literature review",
+            "authors": [
+              "Beatriz M. Reichert",
+              "Rafael Rodrigues Obelheiro"
+            ],
+            "year": 2024,
+            "doi": "https://doi.org/10.1080/1206212x.2024.2390978",
+            "type": "review",
+            "open_access": true,
+            "open_access_url": "https://repositorio.udesc.br/handle/UDESC/1901",
+            "landing_page_url": "https://doi.org/10.1080/1206212x.2024.2390978",
+            "cited_by": 36,
+            "record_url": "https://openalex.org/W4401698164"
+          },
+          {
+            "source": "OpenAlex",
+            "title": "Software Supply Chain Security of Web3",
+            "authors": [
+              "Martin Monperrus"
+            ],
+            "year": 2025,
+            "doi": "https://doi.org/10.1109/apsec66846.2025.00012",
+            "type": "conference-paper",
+            "open_access": true,
+            "open_access_url": "http://arxiv.org/abs/2511.12274",
+            "landing_page_url": "https://doi.org/10.1109/apsec66846.2025.00012",
+            "cited_by": 2,
+            "record_url": "https://openalex.org/W4416459758"
+          },
+          {
+            "source": "Crossref",
+            "title": "Case Studies in Software Supply Chain Security",
+            "authors": [
+              "Aamiruddin Syed"
+            ],
+            "year": 2024,
+            "doi": "10.1007/979-8-8688-0799-2_8",
+            "type": "book-chapter",
+            "record_url": "https://doi.org/10.1007/979-8-8688-0799-2_8",
+            "container": "Supply Chain Software Security"
+          },
+          {
+            "source": "Crossref",
+            "title": "Emerging Trends in Software Supply Chain Security",
+            "authors": [
+              "Aamiruddin Syed"
+            ],
+            "year": 2024,
+            "doi": "10.1007/979-8-8688-0799-2_10",
+            "type": "book-chapter",
+            "record_url": "https://doi.org/10.1007/979-8-8688-0799-2_10",
+            "container": "Supply Chain Software Security"
+          },
+          {
+            "source": "Crossref",
+            "title": "Implementing Comprehensive Security in Your Software Supply Chain",
+            "authors": [
+              "Aamiruddin Syed"
+            ],
+            "year": 2024,
+            "doi": "10.1007/979-8-8688-0799-2_9",
+            "type": "book-chapter",
+            "record_url": "https://doi.org/10.1007/979-8-8688-0799-2_9",
+            "container": "Supply Chain Software Security"
+          },
+          {
+            "source": "Crossref",
+            "title": "Key Technologies in Supply Chain Security",
+            "authors": [
+              "Aamiruddin Syed"
+            ],
+            "year": 2024,
+            "doi": "10.1007/979-8-8688-0799-2_2",
+            "type": "book-chapter",
+            "record_url": "https://doi.org/10.1007/979-8-8688-0799-2_2",
+            "container": "Supply Chain Software Security"
+          },
+          {
+            "source": "Crossref",
+            "title": "DevSecOps Integration in Supply Chain Security",
+            "authors": [
+              "Aamiruddin Syed"
+            ],
+            "year": 2024,
+            "doi": "10.1007/979-8-8688-0799-2_5",
+            "type": "book-chapter",
+            "record_url": "https://doi.org/10.1007/979-8-8688-0799-2_5",
+            "container": "Supply Chain Software Security"
+          }
+        ]
+      }
+    },
+    {
+      "tool": "search_academic",
+      "arguments": {
+        "query": "quantum error correction review",
+        "limit": 5,
+        "year_from": 2023
+      },
+      "result": {
+        "query": "quantum error correction review",
+        "count": 10,
+        "results": [
+          {
+            "source": "OpenAlex",
+            "title": "Quantum Error Correction: A Review of Foundational Principles and Recent Developments",
+            "authors": [
+              "Oğuz Kaan Üstün"
+            ],
+            "year": 2025,
+            "doi": "https://doi.org/10.36227/techrxiv.176652753.39635974/v1",
+            "type": "preprint",
+            "open_access": true,
+            "open_access_url": "https://doi.org/10.36227/techrxiv.176652753.39635974/v1",
+            "landing_page_url": "https://doi.org/10.36227/techrxiv.176652753.39635974/v1",
+            "cited_by": 0,
+            "record_url": "https://openalex.org/W7117160240"
+          },
+          {
+            "source": "OpenAlex",
+            "title": "Quantum Computing: A Contemporary Review of Qubit Platforms, Algorithms, Error Correction, and Emerging Applications",
+            "authors": [
+              "Thamer A Alamoudi"
+            ],
+            "year": 2026,
+            "doi": "https://doi.org/10.5120/ijca2b2d25a3c082",
+            "type": "article",
+            "open_access": true,
+            "open_access_url": "https://doi.org/10.5120/ijca2b2d25a3c082",
+            "landing_page_url": "https://doi.org/10.5120/ijca2b2d25a3c082",
+            "cited_by": 0,
+            "record_url": "https://openalex.org/W7203820682"
+          },
+          {
+            "source": "OpenAlex",
+            "title": "Real-Time Decoding for Quantum Error Correction on Classical Hardware: Systematic Review Data",
+            "authors": [
+              "Rahma Zayoud",
+              "Sghaier Guizani",
+              "Habib Hamam"
+            ],
+            "year": 2026,
+            "doi": "https://doi.org/10.5281/zenodo.24328905",
+            "type": "dataset",
+            "open_access": true,
+            "open_access_url": "https://doi.org/10.5281/zenodo.24328905",
+            "landing_page_url": "https://doi.org/10.5281/zenodo.24328905",
+            "cited_by": 0,
+            "record_url": "https://openalex.org/W7236011062"
+          },
+          {
+            "source": "OpenAlex",
+            "title": "A Comprehensive Review of Recent Progress in Quantum Error Correction: Codes, Decoders, and Fault-Tolerant Architectures",
+            "authors": [
+              "Volkan Erol"
+            ],
+            "year": 2025,
+            "doi": "https://doi.org/10.20944/preprints202509.1037.v2",
+            "type": "preprint",
+            "open_access": true,
+            "open_access_url": "https://doi.org/10.20944/preprints202509.1037.v2",
+            "landing_page_url": "https://doi.org/10.20944/preprints202509.1037.v2",
+            "cited_by": 3,
+            "record_url": "https://openalex.org/W4414257568"
+          },
+          {
+            "source": "OpenAlex",
+            "title": "A Review on Recent Advances in Quantum Error Correction: From Theory to Practical Applications",
+            "authors": [
+              "Sandala Lakshmi Deepika",
+              "Deepak Ch"
+            ],
+            "year": 2026,
+            "doi": "https://doi.org/10.1051/epjconf/202636001023",
+            "type": "conference-paper",
+            "open_access": true,
+            "open_access_url": "https://doi.org/10.1051/epjconf/202636001023",
+            "landing_page_url": "https://doi.org/10.1051/epjconf/202636001023",
+            "cited_by": 1,
+            "record_url": "https://openalex.org/W7140086482"
+          },
+          {
+            "source": "Crossref",
+            "title": "Experimental quantum error correction",
+            "authors": [
+              "Dave Bacon"
+            ],
+            "year": 2013,
+            "doi": "10.1017/cbo9781139034807.023",
+            "type": "book-chapter",
+            "record_url": "https://doi.org/10.1017/cbo9781139034807.023",
+            "container": "Quantum Error Correction"
+          },
+          {
+            "source": "Crossref",
+            "title": "Quantum Error Correction",
+            "authors": [
+              "Ivan Djordjevic"
+            ],
+            "year": 2012,
+            "doi": "10.1016/b978-0-12-385491-9.00007-1",
+            "type": "book-chapter",
+            "record_url": "https://doi.org/10.1016/b978-0-12-385491-9.00007-1",
+            "container": "Quantum Information Processing and Quantum Error Correction"
+          },
+          {
+            "source": "Crossref",
+            "title": "Quantum Error Correction",
+            "authors": [
+              "Ivan B. Djordjevic"
+            ],
+            "year": 2021,
+            "doi": "10.1016/b978-0-12-821982-9.00013-7",
+            "type": "book-chapter",
+            "record_url": "https://doi.org/10.1016/b978-0-12-821982-9.00013-7",
+            "container": "Quantum Information Processing, Quantum Computing, and Quantum Error Correction"
+          },
+          {
+            "source": "Crossref",
+            "title": "Optimization-based quantum error correction",
+            "authors": [
+              "Andrew Fletcher"
+            ],
+            "year": 2013,
+            "doi": "10.1017/cbo9781139034807.015",
+            "type": "book-chapter",
+            "record_url": "https://doi.org/10.1017/cbo9781139034807.015",
+            "container": "Quantum Error Correction"
+          },
+          {
+            "source": "Crossref",
+            "title": "Error correction in quantum communication",
+            "authors": [
+              "Mark Wilde"
+            ],
+            "year": 2013,
+            "doi": "10.1017/cbo9781139034807.026",
+            "type": "book-chapter",
+            "record_url": "https://doi.org/10.1017/cbo9781139034807.026",
+            "container": "Quantum Error Correction"
+          }
+        ]
+      }
+    },
+    {
+      "tool": "search_academic",
+      "arguments": {
+        "query": "CRISPR genome editing review",
+        "limit": 5,
+        "year_from": 2023
+      },
+      "result": {
+        "query": "CRISPR genome editing review",
+        "count": 10,
+        "results": [
+          {
+            "source": "OpenAlex",
+            "title": "Application of CRISPR-Cas9 genome editing technology in various fields: A review",
+            "authors": [
+              "Arif Nur Muhammad Ansori",
+              "Yulanda Antonius",
+              "Raden Joko Kuncoroningrat Susilo",
+              "Suhailah Hayaza",
+              "Viol Dhea Kharisma",
+              "Arli Aditya Parikesit"
+            ],
+            "year": 2023,
+            "doi": "https://doi.org/10.52225/narra.v3i2.184",
+            "type": "review",
+            "open_access": true,
+            "open_access_url": "https://doi.org/10.52225/narra.v3i2.184",
+            "landing_page_url": "https://doi.org/10.52225/narra.v3i2.184",
+            "cited_by": 307,
+            "record_url": "https://openalex.org/W4386202976"
+          },
+          {
+            "source": "OpenAlex",
+            "title": "A review on molecular scissoring with CRISPR/Cas9 genome editing technology",
+            "authors": [
+              "Muskan Irfan",
+              "Hammad Majeed",
+              "Tehreema Iftikhar",
+              "Pritam Kumar Ravi"
+            ],
+            "year": 2024,
+            "doi": "https://doi.org/10.1093/toxres/tfae105",
+            "type": "review",
+            "open_access": true,
+            "open_access_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/11240166",
+            "landing_page_url": "https://doi.org/10.1093/toxres/tfae105",
+            "cited_by": 37,
+            "record_url": "https://openalex.org/W4400588834"
+          },
+          {
+            "source": "OpenAlex",
+            "title": "CRISPR-based microalgal genome editing and the potential for sustainable aquaculture: a comprehensive review",
+            "authors": [
+              "B. Ambily",
+              "V. P. Limna Mol",
+              "Hariharan Sini",
+              "Kottayath Govindan Nevin"
+            ],
+            "year": 2024,
+            "doi": "https://doi.org/10.1007/s10811-024-03376-x",
+            "type": "review",
+            "open_access": false,
+            "open_access_url": null,
+            "landing_page_url": "https://doi.org/10.1007/s10811-024-03376-x",
+            "cited_by": 28,
+            "record_url": "https://openalex.org/W4404668768"
+          },
+          {
+            "source": "OpenAlex",
+            "title": "Genome editing of pseudorabies virus in the CRISPR/Cas9 era: a mini-review",
+            "authors": [
+              "Haiming Wang",
+              "Yang-Yang Qiao",
+              "Bing-Yan Cai",
+              "Ju Tan",
+              "Na Lei",
+              "Yu Wang"
+            ],
+            "year": 2023,
+            "doi": "https://doi.org/10.3389/fvets.2023.1237186",
+            "type": "review",
+            "open_access": true,
+            "open_access_url": "https://doi.org/10.3389/fvets.2023.1237186",
+            "landing_page_url": "https://doi.org/10.3389/fvets.2023.1237186",
+            "cited_by": 10,
+            "record_url": "https://openalex.org/W4383218444"
+          },
+          {
+            "source": "OpenAlex",
+            "title": "Advances and Challenges in Crispr-cas9 Microbial Genome Editing: a Review",
+            "authors": [
+              "Renáta Kozáčiková",
+              "Andrej Jedlička",
+              "Vanessa Gelanová",
+              "Juraj Krajčovič",
+              "Dominika Vešelényiová"
+            ],
+            "year": 2025,
+            "doi": "https://doi.org/10.34135/nbc.2190",
+            "type": "review",
+            "open_access": true,
+            "open_access_url": "https://doi.org/10.34135/nbc.2190",
+            "landing_page_url": "https://doi.org/10.34135/nbc.2190",
+            "cited_by": 0,
+            "record_url": "https://openalex.org/W7131781811"
+          },
+          {
+            "source": "Crossref",
+            "title": "Treating superbugs: CRISPR-genome editing",
+            "authors": [],
+            "year": null,
+            "doi": "10.1036/1097-8542.yb150668",
+            "type": "dataset",
+            "record_url": "https://doi.org/10.1036/1097-8542.yb150668",
+            "container": "AccessScience"
+          },
+          {
+            "source": "Crossref",
+            "title": "Review for \"Zona pellucida treatment before CRISPR/Cas9‐mediated genome editing of porcine zygotes\"",
+            "authors": [],
+            "year": 2021,
+            "doi": "10.1002/vms3.659/v1/review1",
+            "type": "peer-review",
+            "record_url": "https://doi.org/10.1002/vms3.659/v1/review1",
+            "container": null
+          },
+          {
+            "source": "Crossref",
+            "title": "Review for \"Zona pellucida treatment before CRISPR/Cas9‐mediated genome editing of porcine zygotes\"",
+            "authors": [],
+            "year": 2021,
+            "doi": "10.1002/vms3.659/v2/review1",
+            "type": "peer-review",
+            "record_url": "https://doi.org/10.1002/vms3.659/v2/review1",
+            "container": null
+          },
+          {
+            "source": "Crossref",
+            "title": "Genome Editing of Maize with CRISPR/Cas Systems: Past, Present, and Future",
+            "authors": [
+              "Bushra Hafeez Kiani"
+            ],
+            "year": 2023,
+            "doi": "10.1201/9781003331759-9",
+            "type": "book-chapter",
+            "record_url": "https://doi.org/10.1201/9781003331759-9",
+            "container": "CRISPR/Cas-Mediated Genome Editing in Plants"
+          },
+          {
+            "source": "Crossref",
+            "title": "Review for \"Surface-Mediated Hydrogel Patch for localized CRISPR genome editing in Inflammatory Wound Therapy\"",
+            "authors": [],
+            "year": 2026,
+            "doi": "10.1039/d6mh01100d/v1/review2",
+            "type": "peer-review",
+            "record_url": "https://doi.org/10.1039/d6mh01100d/v1/review2",
+            "container": null
+          }
+        ]
+      }
+    },
+    {
+      "tool": "search_books",
+      "arguments": {
+        "query": "Artificial Intelligence A Modern Approach Russell Norvig",
+        "limit": 3
+      },
+      "result": {
+        "query": "Artificial Intelligence A Modern Approach Russell Norvig",
+        "count": 6,
+        "results": [
+          {
+            "title": "Artificial Intelligence",
+            "authors": [
+              "Stuart J. Russell",
+              "Peter Norvig"
+            ],
+            "first_publish_year": 1994,
+            "edition_count": 39,
+            "languages": [
+              "eng",
+              "ger"
+            ],
+            "isbns": [
+              "9780130803023",
+              "2744074551",
+              "1292024208",
+              "9780137903955",
+              "8120323823",
+              "1292472553",
+              "9781283736855",
+              "9781292401171"
+            ],
+            "publishers": [
+              "CreateSpace Independent Publishing Platform",
+              "Pearson International",
+              "Pearson Publishing",
+              "Pearson Education",
+              "Elsevier"
+            ],
+            "subjects": [
+              "constraint satisfaction",
+              "reasoning",
+              "planning",
+              "uncertainty",
+              "Компьютеры",
+              "Кибернетика: Искусственный интеллект",
+              "Computers",
+              "Cybernetics: Artificial Intelligence"
+            ],
+            "catalog_url": "https://openlibrary.org/works/OL2896994W"
+          },
+          {
+            "title": "Artificial Intelligence A Modern Approach Russell Norvig.",
+            "authors": [],
+            "first_publish_year": 2021,
+            "edition_count": 1,
+            "languages": [],
+            "isbns": [],
+            "publishers": [
+              "Pearson"
+            ],
+            "subjects": [],
+            "catalog_url": "https://openlibrary.org/works/OL46557017W"
+          },
+          {
+            "title": "Instructor's Solutions Manual",
+            "authors": [
+              "Stuart J. Russell",
+              "Peter Norvig"
+            ],
+            "first_publish_year": 1995,
+            "edition_count": 2,
+            "languages": [
+              "eng"
+            ],
+            "isbns": [
+              "9780134671864",
+              "9780133397635",
+              "0133397637",
+              "0134671864"
+            ],
+            "publishers": [
+              "Pearson Education, Limited",
+              "Prentice-hall, Inc."
+            ],
+            "subjects": [],
+            "catalog_url": "https://openlibrary.org/works/OL9321001W"
+          }
+        ]
+      }
+    },
+    {
+      "tool": "search_books",
+      "arguments": {
+        "query": "Introduction to Algorithms Cormen Leiserson Rivest Stein",
+        "limit": 3
+      },
+      "result": {
+        "query": "Introduction to Algorithms Cormen Leiserson Rivest Stein",
+        "count": 7,
+        "results": [
+          {
+            "title": "Introduction to Algorithms",
+            "authors": [
+              "Thomas H. Cormen",
+              "Charles E. Leiserson",
+              "Ronald L. Rivest",
+              "Clifford Stein"
+            ],
+            "first_publish_year": 1990,
+            "edition_count": 18,
+            "languages": [
+              "eng"
+            ],
+            "isbns": [
+              "9788120340077",
+              "9780262533058",
+              "9780262259460",
+              "9780070131514",
+              "9780262258104",
+              "0072970545",
+              "026225946X",
+              "9780262031417"
+            ],
+            "publishers": [
+              "The MIT Press",
+              "McGraw-Hill",
+              "Brand: PHI Learning",
+              "PHI Learning Pvt. Ltd. (Originally MIT Press)",
+              "MIT Press"
+            ],
+            "subjects": [
+              "Algorithms",
+              "Computer algorithms",
+              "Computer programming",
+              "open_syllabus_project",
+              "Programming",
+              "Algorithmes",
+              "Programmation (Informatique)",
+              "54.10 theoretical informatics"
+            ],
+            "catalog_url": "https://openlibrary.org/works/OL4781294W"
+          },
+          {
+            "title": "Algoritmalara Giriş",
+            "authors": [
+              "Thomas H. Cormen",
+              "Charles E. Leiserson",
+              "Ronald L. Rivest",
+              "Clifford Stein"
+            ],
+            "first_publish_year": 2016,
+            "edition_count": 1,
+            "languages": [
+              "tur"
+            ],
+            "isbns": [
+              "9786053556497",
+              "6053556491"
+            ],
+            "publishers": [
+              "Palme Yayinlari"
+            ],
+            "subjects": [],
+            "catalog_url": "https://openlibrary.org/works/OL26226531W"
+          },
+          {
+            "title": "Algorithmen - eine Einführung",
+            "authors": [
+              "Thomas H. Cormen",
+              "Charles E. Leiserson",
+              "Ronald Rivest",
+              "Clifford Stein",
+              "Paul Molitor"
+            ],
+            "first_publish_year": 2004,
+            "edition_count": 6,
+            "languages": [
+              "ger"
+            ],
+            "isbns": [
+              "9783486748611",
+              "9783486275155",
+              "9783110522013",
+              "3486275151",
+              "3486748610",
+              "9783486582628",
+              "3486582623",
+              "3110522101"
+            ],
+            "publishers": [
+              "Oldenbourg Wissensch.Vlg",
+              "de Gruyter GmbH, Walter"
+            ],
+            "subjects": [],
+            "catalog_url": "https://openlibrary.org/works/OL27073320W"
+          }
+        ]
+      }
+    },
+    {
+      "tool": "search_books",
+      "arguments": {
+        "query": "Security Engineering Ross Anderson",
+        "limit": 3
+      },
+      "result": {
+        "query": "Security Engineering Ross Anderson",
+        "count": 5,
+        "results": [
+          {
+            "title": "Security Engineering",
+            "authors": [
+              "Ross J. Anderson"
+            ],
+            "first_publish_year": 2001,
+            "edition_count": 16,
+            "languages": [
+              "eng"
+            ],
+            "isbns": [
+              "1119642833",
+              "9780470313114",
+              "9781119642831",
+              "0470068523",
+              "9780470068526",
+              "0470313110",
+              "9781282822948",
+              "9780471389224"
+            ],
+            "publishers": [
+              "Wiley & Sons, Incorporated, John",
+              "Wiley",
+              "Wiley Technology Pub.",
+              "Wiley Publishing",
+              "Wiley & Sons, Limited, John"
+            ],
+            "subjects": [
+              "Electronic data processing",
+              "Distributed processing",
+              "Computer security",
+              "Electronic data processing, distributed processing",
+              "Verteiltes System",
+              "Monitoring",
+              "Criptologia",
+              "Computabilidade e complexidade"
+            ],
+            "catalog_url": "https://openlibrary.org/works/OL8229364W"
+          },
+          {
+            "title": "Personal Medical Information Security, Engineering, and Ethics",
+            "authors": [
+              "Ross J. Anderson"
+            ],
+            "first_publish_year": 1997,
+            "edition_count": 3,
+            "languages": [
+              "eng"
+            ],
+            "isbns": [
+              "9783642590245",
+              "3540632441",
+              "9783642590238",
+              "3642590233",
+              "9783540632443",
+              "3642590241"
+            ],
+            "publishers": [
+              "Springer",
+              "Springer My Copy UK",
+              "Imprint",
+              "Springer Berlin Heidelberg"
+            ],
+            "subjects": [],
+            "catalog_url": "https://openlibrary.org/works/OL5616440W"
+          },
+          {
+            "title": "Ross Anderson Security Engineering 3rd Edition and Marc Tobias Tobias on Locks Set",
+            "authors": [
+              "Ross J. Anderson",
+              "Marc Weber Tobias"
+            ],
+            "first_publish_year": 2024,
+            "edition_count": 1,
+            "languages": [
+              "eng"
+            ],
+            "isbns": [
+              "1394290640",
+              "9781394290642"
+            ],
+            "publishers": [
+              "Wiley & Sons, Limited, John"
+            ],
+            "subjects": [],
+            "catalog_url": "https://openlibrary.org/works/OL38011316W"
+          }
+        ]
+      }
+    },
+    {
+      "tool": "search_books",
+      "arguments": {
+        "query": "Computer Networking Kurose Ross",
+        "limit": 3
+      },
+      "result": {
+        "query": "Computer Networking Kurose Ross",
+        "count": 36,
+        "results": [
+          {
+            "title": "Computer networking",
+            "authors": [
+              "James F. Kurose",
+              "Keith W. Ross"
+            ],
+            "first_publish_year": 1900,
+            "edition_count": 31,
+            "languages": [
+              "cmn",
+              "eng"
+            ],
+            "isbns": [
+              "0132641712",
+              "9781292405506",
+              "0136681557",
+              "9788131790540",
+              "9780136681557",
+              "9780134311159",
+              "9781292405469",
+              "7040122316"
+            ],
+            "publishers": [
+              "Pearson/Addison-Wesley",
+              "Pearson Education, Limited",
+              "Addison-Wesley",
+              "Addison Wesley",
+              "Dorling Kindersley"
+            ],
+            "subjects": [
+              "Computer networks",
+              "Internet",
+              "Rechnernetz",
+              "Datanät",
+              "Datakommunikation",
+              "Computer Communication Networks",
+              "Réseaux d'ordinateurs",
+              "Computers and IT"
+            ],
+            "catalog_url": "https://openlibrary.org/works/OL56272W"
+          },
+          {
+            "title": "Computer Networks",
+            "authors": [
+              "Andrew S. Tanenbaum",
+              "John David Wetherall",
+              "David J. Wetherall",
+              "Nickolas Feamster",
+              "David Wetherall",
+              "James F. Kurose",
+              "Keith W. Ross"
+            ],
+            "first_publish_year": 1981,
+            "edition_count": 42,
+            "languages": [
+              "fre",
+              "und",
+              "ger",
+              "spa",
+              "eng",
+              "ita"
+            ],
+            "isbns": [
+              "9780130384881",
+              "8120321758",
+              "013162959X",
+              "1292024224",
+              "9789332518742",
+              "9782100043156",
+              "8120311655",
+              "0130384887"
+            ],
+            "publishers": [
+              "Prentice-Hall",
+              "PEARSON",
+              "Prentice-Hall of India",
+              "Pearson Education International",
+              "Prentice Hall, Indian International Ed."
+            ],
+            "subjects": [
+              "Computer networks",
+              "Ordinateurs réseaux d'",
+              "Réseaux d'ordinateurs",
+              "Computernetwerken",
+              "Rechnernetz",
+              "Television journalists",
+              "Drama",
+              "Man-woman relationships"
+            ],
+            "catalog_url": "https://openlibrary.org/works/OL1970691W"
+          },
+          {
+            "title": "Computer Networking",
+            "authors": [
+              "James F. Kurose",
+              "Keith Ross"
+            ],
+            "first_publish_year": 2016,
+            "edition_count": 1,
+            "languages": [
+              "eng"
+            ],
+            "isbns": [
+              "0133594149",
+              "9780133594140"
+            ],
+            "publishers": [
+              "Pearson"
+            ],
+            "subjects": [
+              "Internet",
+              "Computer networks",
+              "Redes de computadoras",
+              "Tk5105.875.i57 k88 2017",
+              "004.6"
+            ],
+            "catalog_url": "https://openlibrary.org/works/OL19542974W"
+          }
+        ]
+      }
+    },
+    {
+      "tool": "search_books",
+      "arguments": {
+        "query": "Structure and Interpretation of Computer Programs Abelson Sussman",
+        "limit": 3
+      },
+      "result": {
+        "query": "Structure and Interpretation of Computer Programs Abelson Sussman",
+        "count": 3,
+        "results": [
+          {
+            "title": "Structure and Interpretation of Computer Programs (SICP)",
+            "authors": [
+              "Harold Abelson",
+              "Gerald Jay Sussman",
+              "Julie Sussman"
+            ],
+            "first_publish_year": 1985,
+            "edition_count": 16,
+            "languages": [
+              "ger",
+              "fre",
+              "eng",
+              "chi"
+            ],
+            "isbns": [
+              "9780070004221",
+              "9780262011532",
+              "9780262510455",
+              "0262510367",
+              "9783540569343",
+              "9788320427127",
+              "9780262510363",
+              "3540638989"
+            ],
+            "publishers": [
+              "MIT Press Ltd",
+              "机械工业出版社",
+              "Ji xie gong ye chu ban she",
+              "MIT Press",
+              "McGraw-Hill"
+            ],
+            "subjects": [
+              "Computer programming",
+              "LISP (Computer program language)",
+              "mirror",
+              "pdf.yt",
+              "Computer science",
+              "Electronic digital computers, programming",
+              "LISP (Langage de programmation)",
+              "Programmeren (computers)"
+            ],
+            "catalog_url": "https://openlibrary.org/works/OL3267304W"
+          },
+          {
+            "title": "Structure and Interpretation of Computer Programs",
+            "authors": [
+              "Harold Abelson",
+              "Gerald J. Sussman",
+              "Julie Sussman"
+            ],
+            "first_publish_year": 1989,
+            "edition_count": 2,
+            "languages": [
+              "eng"
+            ],
+            "isbns": [
+              "9780262510462",
+              "9780262510448",
+              "0262510448",
+              "0262510464"
+            ],
+            "publishers": [
+              "MIT Press"
+            ],
+            "subjects": [
+              "Computer programs"
+            ],
+            "catalog_url": "https://openlibrary.org/works/OL39109952W"
+          },
+          {
+            "title": "Structure and Interpretation of Computer Programs",
+            "authors": [
+              "Harold Abelson & Gerald Jay Sussman Julie Sussman"
+            ],
+            "first_publish_year": 1985,
+            "edition_count": 1,
+            "languages": [],
+            "isbns": [
+              "9780070004368",
+              "0070004366"
+            ],
+            "publishers": [
+              "McGraw-Hill Book Company"
+            ],
+            "subjects": [],
+            "catalog_url": "https://openlibrary.org/works/OL46830179W"
+          }
+        ]
+      }
+    }
+  ]
+}

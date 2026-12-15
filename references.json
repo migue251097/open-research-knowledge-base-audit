@@ -1,0 +1,887 @@
+{
+  "schema_version": "2.2",
+  "updated": "2026-12-15",
+  "principle": "La verificación bibliográfica prueba existencia e identidad, no calidad científica. La calidad se evalúa por separado y el estudio de contenido solo se afirma con texto legal accesible y notas trazables.",
+  "references": [
+    {
+      "id": "REF-0001",
+      "category": "artificial_intelligence",
+      "title": "Deep learning",
+      "authors": [
+        "Yann LeCun",
+        "Yoshua Bengio",
+        "Geoffrey Hinton"
+      ],
+      "year": 2015,
+      "publication_type": "article",
+      "publisher_or_venue": "Nature",
+      "identifiers": {
+        "doi": "10.1038/nature14539",
+        "isbn": null
+      },
+      "discovery": {
+        "source": "manual_seed",
+        "method": "DOI conocido usado para probar lookup_doi",
+        "queried_at": "2026-12-15"
+      },
+      "verification": {
+        "source": "Crossref via Open Research MCP",
+        "method": "lookup_doi",
+        "queried_at": "2026-12-15",
+        "bibliographic_level": "A",
+        "existence_verified": true
+      },
+      "record_url": "https://doi.org/10.1038/nature14539",
+      "open_access": {
+        "status": "unknown",
+        "evidence": "Crossref no aportó licencia abierta en la respuesta; no se afirma acceso abierto."
+      },
+      "quality_assessment": {
+        "overall_status": "preliminary",
+        "basis": "Revista Nature y autores centrales; calidad no evaluada por lectura completa en este ciclo.",
+        "doi_or_isbn_alone_is_quality_evidence": false,
+        "dimensions": {
+          "methodological_rigor": {
+            "status": "not_assessed",
+            "basis": "No se evaluaron métodos en profundidad salvo notas de contenido indicadas."
+          },
+          "currency": {
+            "status": "preliminary",
+            "basis": "Publicación de 2015; vigencia depende del tema y debe contrastarse con literatura posterior."
+          },
+          "relevance": {
+            "status": "preliminary",
+            "basis": "Relevante para la categoría artificial_intelligence según título, fuente y contexto de búsqueda."
+          },
+          "evidence_quality": {
+            "status": "not_assessed",
+            "basis": "La existencia bibliográfica no prueba fuerza de evidencia."
+          },
+          "limitations": {
+            "status": "recorded",
+            "basis": "Existencia y metadatos verificados; contenido no estudiado en esta base."
+          }
+        }
+      },
+      "content_study": {
+        "status": "metadata_only",
+        "note_file": null,
+        "source_url": null,
+        "consulted_at": null,
+        "document_sha256": null,
+        "license_or_access_basis": "Crossref no aportó licencia abierta en la respuesta; no se afirma acceso abierto."
+      },
+      "observations": "Existencia y metadatos verificados; contenido no estudiado en esta base.",
+      "first_seen_cycle": "cycle-0001",
+      "last_updated_cycle": "cycle-0003-architecture-and-study"
+    },
+    {
+      "id": "REF-0002",
+      "category": "artificial_intelligence",
+      "title": "Software Testing With Large Language Models: Survey, Landscape, and Vision",
+      "authors": [
+        "Junjie Wang",
+        "Yuchao Huang",
+        "Chunyang Chen",
+        "Zhe Liu",
+        "Song Wang",
+        "Qing Wang"
+      ],
+      "year": 2024,
+      "publication_type": "article",
+      "publisher_or_venue": "IEEE Transactions on Software Engineering",
+      "identifiers": {
+        "doi": "10.1109/tse.2024.3368208",
+        "isbn": null
+      },
+      "discovery": {
+        "source": "OpenAlex via Open Research MCP",
+        "method": "search_academic: large language models survey",
+        "queried_at": "2026-12-15"
+      },
+      "verification": {
+        "source": "Crossref via Open Research MCP",
+        "method": "lookup_doi",
+        "queried_at": "2026-12-15",
+        "bibliographic_level": "A",
+        "existence_verified": true
+      },
+      "record_url": "https://openalex.org/W4391974543",
+      "open_access": {
+        "status": "open_version_reported",
+        "evidence": "OpenAlex informó http://arxiv.org/abs/2307.07221 como enlace abierto; licencia de esa versión no verificada."
+      },
+      "quality_assessment": {
+        "overall_status": "preliminary",
+        "basis": "Artículo en IEEE Transactions on Software Engineering y 1189 citas informadas por OpenAlex al consultar; no se leyó texto completo.",
+        "doi_or_isbn_alone_is_quality_evidence": false,
+        "dimensions": {
+          "methodological_rigor": {
+            "status": "not_assessed",
+            "basis": "No se evaluaron métodos en profundidad salvo notas de contenido indicadas."
+          },
+          "currency": {
+            "status": "preliminary",
+            "basis": "Publicación de 2024; vigencia depende del tema y debe contrastarse con literatura posterior."
+          },
+          "relevance": {
+            "status": "preliminary",
+            "basis": "Relevante para la categoría artificial_intelligence según título, fuente y contexto de búsqueda."
+          },
+          "evidence_quality": {
+            "status": "not_assessed",
+            "basis": "La existencia bibliográfica no prueba fuerza de evidencia."
+          },
+          "limitations": {
+            "status": "recorded",
+            "basis": "Crossref confirmó título, autores, fecha y revista."
+          }
+        }
+      },
+      "content_study": {
+        "status": "metadata_only",
+        "note_file": null,
+        "source_url": null,
+        "consulted_at": null,
+        "document_sha256": null,
+        "license_or_access_basis": "OpenAlex informó http://arxiv.org/abs/2307.07221 como enlace abierto; licencia de esa versión no verificada."
+      },
+      "observations": "Crossref confirmó título, autores, fecha y revista.",
+      "first_seen_cycle": "cycle-0001",
+      "last_updated_cycle": "cycle-0003-architecture-and-study"
+    },
+    {
+      "id": "REF-0003",
+      "category": "artificial_intelligence",
+      "title": "Graph Retrieval-Augmented Generation: A Survey",
+      "authors": [
+        "Boci Peng",
+        "Yun Zhu",
+        "Yongchao Liu",
+        "Xiaohe Bo",
+        "Haizhou Shi",
+        "Chuntao Hong",
+        "Yan Zhang",
+        "Siliang Tang"
+      ],
+      "year": 2025,
+      "publication_type": "article",
+      "publisher_or_venue": "ACM Transactions on Information Systems",
+      "identifiers": {
+        "doi": "10.1145/3777378",
+        "isbn": null
+      },
+      "discovery": {
+        "source": "OpenAlex via Open Research MCP",
+        "method": "search_academic: retrieval augmented generation survey",
+        "queried_at": "2026-12-15"
+      },
+      "verification": {
+        "source": "Crossref via Open Research MCP",
+        "method": "lookup_doi",
+        "queried_at": "2026-12-15",
+        "bibliographic_level": "A",
+        "existence_verified": true
+      },
+      "record_url": "https://openalex.org/W4416379250",
+      "open_access": {
+        "status": "open_version_reported",
+        "evidence": "OpenAlex informó http://arxiv.org/abs/2408.08921; licencia no verificada."
+      },
+      "quality_assessment": {
+        "overall_status": "preliminary",
+        "basis": "Revisión en ACM Transactions on Information Systems y 1074 citas informadas por OpenAlex; resumen Crossref disponible, texto completo no estudiado.",
+        "doi_or_isbn_alone_is_quality_evidence": false,
+        "dimensions": {
+          "methodological_rigor": {
+            "status": "not_assessed",
+            "basis": "No se evaluaron métodos en profundidad salvo notas de contenido indicadas."
+          },
+          "currency": {
+            "status": "preliminary",
+            "basis": "Publicación de 2025; vigencia depende del tema y debe contrastarse con literatura posterior."
+          },
+          "relevance": {
+            "status": "preliminary",
+            "basis": "Relevante para la categoría artificial_intelligence según título, fuente y contexto de búsqueda."
+          },
+          "evidence_quality": {
+            "status": "not_assessed",
+            "basis": "La existencia bibliográfica no prueba fuerza de evidencia."
+          },
+          "limitations": {
+            "status": "recorded",
+            "basis": "OpenAlex mostró seis autores y Crossref ocho; se usa Crossref para autores."
+          }
+        }
+      },
+      "content_study": {
+        "status": "metadata_only",
+        "note_file": null,
+        "source_url": null,
+        "consulted_at": null,
+        "document_sha256": null,
+        "license_or_access_basis": "OpenAlex informó http://arxiv.org/abs/2408.08921; licencia no verificada."
+      },
+      "observations": "OpenAlex mostró seis autores y Crossref ocho; se usa Crossref para autores.",
+      "first_seen_cycle": "cycle-0001",
+      "last_updated_cycle": "cycle-0003-architecture-and-study"
+    },
+    {
+      "id": "REF-0004",
+      "category": "artificial_intelligence",
+      "title": "Artificial Intelligence: A Modern Approach",
+      "authors": [
+        "Stuart J. Russell",
+        "Peter Norvig"
+      ],
+      "year": 2020,
+      "publication_type": "book",
+      "publisher_or_venue": "Pearson",
+      "identifiers": {
+        "doi": null,
+        "isbn": "9780134610993"
+      },
+      "discovery": {
+        "source": "Open Library via Open Research MCP",
+        "method": "search_books: Artificial Intelligence A Modern Approach Russell Norvig",
+        "queried_at": "2026-12-15"
+      },
+      "verification": {
+        "source": "Open Library via Open Research MCP",
+        "method": "lookup_isbn",
+        "queried_at": "2026-12-15",
+        "bibliographic_level": "A",
+        "existence_verified": true
+      },
+      "record_url": "https://openlibrary.org/works/OL2896994W",
+      "open_access": {
+        "status": "not_open_access",
+        "evidence": "Libro comercial; no se encontró versión completa legal abierta en este ciclo."
+      },
+      "quality_assessment": {
+        "overall_status": "preliminary",
+        "basis": "Libro de referencia ampliamente adoptado según conocimiento previo, pero la base solo verificó metadatos; no se estudió el contenido.",
+        "doi_or_isbn_alone_is_quality_evidence": false,
+        "dimensions": {
+          "methodological_rigor": {
+            "status": "not_assessed",
+            "basis": "No se evaluaron métodos en profundidad salvo notas de contenido indicadas."
+          },
+          "currency": {
+            "status": "preliminary",
+            "basis": "Publicación de 2020; vigencia depende del tema y debe contrastarse con literatura posterior."
+          },
+          "relevance": {
+            "status": "preliminary",
+            "basis": "Relevante para la categoría artificial_intelligence según título, fuente y contexto de búsqueda."
+          },
+          "evidence_quality": {
+            "status": "not_assessed",
+            "basis": "La existencia bibliográfica no prueba fuerza de evidencia."
+          },
+          "limitations": {
+            "status": "recorded",
+            "basis": "La obra agrupa 39 ediciones; ISBN verificado corresponde a edición Pearson catalogada en 2020."
+          }
+        }
+      },
+      "content_study": {
+        "status": "metadata_only",
+        "note_file": null,
+        "source_url": null,
+        "consulted_at": null,
+        "document_sha256": null,
+        "license_or_access_basis": "Libro comercial; no se encontró versión completa legal abierta en este ciclo."
+      },
+      "observations": "La obra agrupa 39 ediciones; ISBN verificado corresponde a edición Pearson catalogada en 2020.",
+      "first_seen_cycle": "cycle-0001",
+      "last_updated_cycle": "cycle-0003-architecture-and-study"
+    },
+    {
+      "id": "REF-0005",
+      "category": "cybersecurity",
+      "title": "Zero Trust Architecture",
+      "authors": [
+        "Scott Rose",
+        "Oliver Borchert",
+        "Stu Mitchell",
+        "Sean Connelly"
+      ],
+      "year": 2020,
+      "publication_type": "special_publication_technical_guidance",
+      "publisher_or_venue": "National Institute of Standards and Technology",
+      "identifiers": {
+        "doi": "10.6028/nist.sp.800-207",
+        "isbn": null
+      },
+      "discovery": {
+        "source": "manual_seed",
+        "method": "DOI NIST usado para verificar estándar zero trust",
+        "queried_at": "2026-12-15"
+      },
+      "verification": {
+        "source": "Crossref via Open Research MCP + PDF oficial NIST",
+        "method": "lookup_doi y lectura de secciones del PDF oficial",
+        "queried_at": "2026-12-15",
+        "bibliographic_level": "A",
+        "existence_verified": true
+      },
+      "record_url": "https://doi.org/10.6028/NIST.SP.800-207",
+      "open_access": {
+        "status": "open",
+        "evidence": "PDF oficial gratuito en nvlpubs.nist.gov; el documento indica que no está sujeto a copyright en EE. UU."
+      },
+      "quality_assessment": {
+        "overall_status": "authoritative_technical_guidance",
+        "basis": "NIST Special Publication 800-207: guía técnica autoritativa desarrollada bajo FISMA y colaboración federal. No es un estándar formal ni un estudio empírico.",
+        "doi_or_isbn_alone_is_quality_evidence": false,
+        "dimensions": {
+          "methodological_rigor": {
+            "status": "guidance_reviewed",
+            "basis": "Guía conceptual y arquitectónica; no presenta experimento propio."
+          },
+          "currency": {
+            "status": "preliminary",
+            "basis": "Publicación de 2020; vigencia depende del tema y debe contrastarse con literatura posterior."
+          },
+          "relevance": {
+            "status": "preliminary",
+            "basis": "Relevante para la categoría cybersecurity según título, fuente y contexto de búsqueda."
+          },
+          "evidence_quality": {
+            "status": "authoritative_guidance",
+            "basis": "Autoridad institucional y proceso NIST; recomendaciones deben contrastarse con contexto y guías posteriores."
+          },
+          "limitations": {
+            "status": "recorded",
+            "basis": "Se estudiaron secciones 2, 2.1, 3 y 5; no se afirma lectura completa de las 59 páginas."
+          }
+        }
+      },
+      "content_study": {
+        "status": "partial_sections_studied",
+        "note_file": "notes/REF-0005-nist-sp-800-207.md",
+        "source_url": "https://nvlpubs.nist.gov/nistpubs/specialpublications/NIST.SP.800-207.pdf",
+        "consulted_at": "2026-12-15",
+        "document_sha256": "0290d6ece24874287316f4bf430fef770aa4ec08a2227c8f2c1e5b2ff975e03d",
+        "license_or_access_basis": "PDF oficial gratuito; documento no sujeto a copyright en EE. UU. según el propio NIST.",
+        "document_file": "documents/REF-0005-NIST.SP.800-207.pdf"
+      },
+      "observations": "Se estudiaron secciones 2, 2.1, 3 y 5; no se afirma lectura completa de las 59 páginas.",
+      "first_seen_cycle": "cycle-0001",
+      "last_updated_cycle": "cycle-0003-architecture-and-study"
+    },
+    {
+      "id": "REF-0006",
+      "category": "cybersecurity",
+      "title": "Flexible zero trust architecture for the cybersecurity of industrial IoT infrastructures",
+      "authors": [
+        "Claudio Zanasi",
+        "Silvio Russo",
+        "Michele Colajanni"
+      ],
+      "year": 2024,
+      "publication_type": "article",
+      "publisher_or_venue": "Ad Hoc Networks",
+      "identifiers": {
+        "doi": "10.1016/j.adhoc.2024.103414",
+        "isbn": null
+      },
+      "discovery": {
+        "source": "OpenAlex via Open Research MCP",
+        "method": "search_academic: zero trust architecture cybersecurity",
+        "queried_at": "2026-12-15"
+      },
+      "verification": {
+        "source": "Crossref via Open Research MCP",
+        "method": "lookup_doi",
+        "queried_at": "2026-12-15",
+        "bibliographic_level": "A",
+        "existence_verified": true
+      },
+      "record_url": "https://doi.org/10.1016/j.adhoc.2024.103414",
+      "open_access": {
+        "status": "open_license_reported",
+        "evidence": "Crossref registra licencia CC BY-NC-ND 4.0 para la versión de registro."
+      },
+      "quality_assessment": {
+        "overall_status": "peer_reviewed_article_preliminary",
+        "basis": "Artículo en Ad Hoc Networks, recibido 2023, revisado y aceptado en enero de 2024; evaluación detallada en nota de estudio.",
+        "doi_or_isbn_alone_is_quality_evidence": false,
+        "dimensions": {
+          "methodological_rigor": {
+            "status": "prototype_evaluated",
+            "basis": "Prototipo con Nebula, gestión de configuración/certificados y pruebas de rendimiento; entorno emulado, no planta industrial real."
+          },
+          "currency": {
+            "status": "current",
+            "basis": "Publicado en 2024; relevante para IIoT y zero trust, sujeto a evolución de Nebula y amenazas."
+          },
+          "relevance": {
+            "status": "high_for_iiot_zero_trust",
+            "basis": "Arquitectura y prototipo directamente orientados a IIoT heterogéneo."
+          },
+          "evidence_quality": {
+            "status": "moderate_preliminary",
+            "basis": "Experimentos de rendimiento y resiliencia en testbed cloud/Kubernetes; datos disponibles a pedido, sin dataset público en el artículo."
+          },
+          "limitations": {
+            "status": "recorded",
+            "basis": "Testbed emulado, dependencia de Nebula, servicio de configuración como posible cuello de botella, propagación no instantánea y modo unsafe para dispositivos sin soporte."
+          }
+        }
+      },
+      "content_study": {
+        "status": "partial_sections_studied",
+        "note_file": "notes/REF-0006-flexible-zero-trust-iiot.md",
+        "source_url": "https://cris.unibo.it/bitstream/11585/958250/1/1-s2.0-S1570870524000258-main.pdf",
+        "consulted_at": "2026-12-15",
+        "document_sha256": "5d09e5e5be262bc1e4fd5d01b19db547b74433d4ac313e4fc276801c6e29e8f8",
+        "license_or_access_basis": "Artículo open access CC BY-NC-ND 4.0 según Crossref y el PDF.",
+        "document_file": "documents/REF-0006-flexible-zero-trust-iiot.pdf"
+      },
+      "observations": "Licencia CC BY-NC-ND 4.0 informada por Crossref y el PDF; contenido estudiado parcialmente por secciones, con nota trazable en notes/REF-0006-flexible-zero-trust-iiot.md.",
+      "first_seen_cycle": "cycle-0001",
+      "last_updated_cycle": "cycle-0004-corrections-v2.2"
+    },
+    {
+      "id": "REF-0007",
+      "category": "cybersecurity",
+      "title": "Research Directions in Software Supply Chain Security",
+      "authors": [
+        "Laurie Williams",
+        "Giacomo Benedetti",
+        "Sivana Hamer",
+        "Ranindya Paramitha",
+        "Imranur Rahman",
+        "Mahzabin Tamanna",
+        "Greg Tystahl",
+        "Nusrat Zahan",
+        "Patrick Morrison",
+        "Yasemin Acar",
+        "Michel Cukier",
+        "Christian Kästner"
+      ],
+      "year": 2025,
+      "publication_type": "article",
+      "publisher_or_venue": "ACM Transactions on Software Engineering and Methodology",
+      "identifiers": {
+        "doi": "10.1145/3714464",
+        "isbn": null
+      },
+      "discovery": {
+        "source": "OpenAlex via Open Research MCP",
+        "method": "search_academic: software supply chain security",
+        "queried_at": "2026-12-15"
+      },
+      "verification": {
+        "source": "Crossref via Open Research MCP",
+        "method": "lookup_doi",
+        "queried_at": "2026-12-15",
+        "bibliographic_level": "A",
+        "existence_verified": true
+      },
+      "record_url": "https://openalex.org/W4406866500",
+      "open_access": {
+        "status": "closed_or_unknown",
+        "evidence": "OpenAlex no lo marcó abierto y no aportó enlace abierto."
+      },
+      "quality_assessment": {
+        "overall_status": "preliminary",
+        "basis": "Artículo ACM TOSEM con resumen Crossref; calidad metodológica no evaluada.",
+        "doi_or_isbn_alone_is_quality_evidence": false,
+        "dimensions": {
+          "methodological_rigor": {
+            "status": "not_assessed",
+            "basis": "No se evaluaron métodos en profundidad salvo notas de contenido indicadas."
+          },
+          "currency": {
+            "status": "preliminary",
+            "basis": "Publicación de 2025; vigencia depende del tema y debe contrastarse con literatura posterior."
+          },
+          "relevance": {
+            "status": "preliminary",
+            "basis": "Relevante para la categoría cybersecurity según título, fuente y contexto de búsqueda."
+          },
+          "evidence_quality": {
+            "status": "not_assessed",
+            "basis": "La existencia bibliográfica no prueba fuerza de evidencia."
+          },
+          "limitations": {
+            "status": "recorded",
+            "basis": "Variante de nombre Laurie A. Williams en OpenAlex frente a Laurie Williams en Crossref."
+          }
+        }
+      },
+      "content_study": {
+        "status": "metadata_only",
+        "note_file": null,
+        "source_url": null,
+        "consulted_at": null,
+        "document_sha256": null,
+        "license_or_access_basis": "OpenAlex no lo marcó abierto y no aportó enlace abierto."
+      },
+      "observations": "Variante de nombre Laurie A. Williams en OpenAlex frente a Laurie Williams en Crossref.",
+      "first_seen_cycle": "cycle-0001",
+      "last_updated_cycle": "cycle-0003-architecture-and-study"
+    },
+    {
+      "id": "REF-0008",
+      "category": "cybersecurity",
+      "title": "Security Engineering: A Guide to Building Dependable Distributed Systems",
+      "authors": [
+        "Ross J. Anderson"
+      ],
+      "year": 2020,
+      "publication_type": "book",
+      "publisher_or_venue": "Wiley & Sons, Incorporated, John",
+      "identifiers": {
+        "doi": null,
+        "isbn": "9781119642831"
+      },
+      "discovery": {
+        "source": "Open Library via Open Research MCP",
+        "method": "search_books: Security Engineering Ross Anderson",
+        "queried_at": "2026-12-15"
+      },
+      "verification": {
+        "source": "Open Library via Open Research MCP",
+        "method": "lookup_isbn",
+        "queried_at": "2026-12-15",
+        "bibliographic_level": "A",
+        "existence_verified": true
+      },
+      "record_url": "https://openlibrary.org/works/OL8229364W",
+      "open_access": {
+        "status": "not_open_access",
+        "evidence": "Libro comercial; no se estudió texto completo."
+      },
+      "quality_assessment": {
+        "overall_status": "preliminary",
+        "basis": "Obra de referencia de seguridad según reputación externa; en esta base solo hay verificación bibliográfica.",
+        "doi_or_isbn_alone_is_quality_evidence": false,
+        "dimensions": {
+          "methodological_rigor": {
+            "status": "not_assessed",
+            "basis": "No se evaluaron métodos en profundidad salvo notas de contenido indicadas."
+          },
+          "currency": {
+            "status": "preliminary",
+            "basis": "Publicación de 2020; vigencia depende del tema y debe contrastarse con literatura posterior."
+          },
+          "relevance": {
+            "status": "preliminary",
+            "basis": "Relevante para la categoría cybersecurity según título, fuente y contexto de búsqueda."
+          },
+          "evidence_quality": {
+            "status": "not_assessed",
+            "basis": "La existencia bibliográfica no prueba fuerza de evidencia."
+          },
+          "limitations": {
+            "status": "recorded",
+            "basis": "Edición Wiley catalogada en 2020."
+          }
+        }
+      },
+      "content_study": {
+        "status": "metadata_only",
+        "note_file": null,
+        "source_url": null,
+        "consulted_at": null,
+        "document_sha256": null,
+        "license_or_access_basis": "Libro comercial; no se estudió texto completo."
+      },
+      "observations": "Edición Wiley catalogada en 2020.",
+      "first_seen_cycle": "cycle-0001",
+      "last_updated_cycle": "cycle-0003-architecture-and-study"
+    },
+    {
+      "id": "REF-0009",
+      "category": "cybersecurity",
+      "title": "The Web Application Hacker's Handbook: Finding and Exploiting Security Flaws",
+      "authors": [
+        "Dafydd Stuttard",
+        "Marcus Pinto"
+      ],
+      "year": 2011,
+      "publication_type": "book",
+      "publisher_or_venue": "Wiley",
+      "identifiers": {
+        "doi": null,
+        "isbn": "9781118026472"
+      },
+      "discovery": {
+        "source": "Open Library via Open Research MCP",
+        "method": "search_books y revisión de ediciones",
+        "queried_at": "2026-12-15"
+      },
+      "verification": {
+        "source": "Open Library via Open Research MCP",
+        "method": "lookup_isbn de varios ISBN",
+        "queried_at": "2026-12-15",
+        "bibliographic_level": "A",
+        "existence_verified": true
+      },
+      "record_url": "https://openlibrary.org/works/OL13814659W",
+      "open_access": {
+        "status": "not_open_access",
+        "evidence": "No se encontró versión completa oficial abierta; Open Library indicó no disponible y solo vista previa."
+      },
+      "quality_assessment": {
+        "overall_status": "preliminary",
+        "basis": "Manual práctico reconocido; no se estudió el libro completo.",
+        "doi_or_isbn_alone_is_quality_evidence": false,
+        "dimensions": {
+          "methodological_rigor": {
+            "status": "not_assessed",
+            "basis": "No se evaluaron métodos en profundidad salvo notas de contenido indicadas."
+          },
+          "currency": {
+            "status": "preliminary",
+            "basis": "Publicación de 2011; vigencia depende del tema y debe contrastarse con literatura posterior."
+          },
+          "relevance": {
+            "status": "preliminary",
+            "basis": "Relevante para la categoría cybersecurity según título, fuente y contexto de búsqueda."
+          },
+          "evidence_quality": {
+            "status": "not_assessed",
+            "basis": "La existencia bibliográfica no prueba fuerza de evidencia."
+          },
+          "limitations": {
+            "status": "recorded",
+            "basis": "12 registros incluyen duplicados y variantes; ISBN ebook asociados 9781118175224, 9781118175231 y 9781118175248."
+          }
+        }
+      },
+      "content_study": {
+        "status": "metadata_only",
+        "note_file": null,
+        "source_url": null,
+        "consulted_at": null,
+        "document_sha256": null,
+        "license_or_access_basis": "No se encontró versión completa oficial abierta; Open Library indicó no disponible y solo vista previa."
+      },
+      "observations": "12 registros incluyen duplicados y variantes; ISBN ebook asociados 9781118175224, 9781118175231 y 9781118175248.",
+      "first_seen_cycle": "cycle-0001",
+      "last_updated_cycle": "cycle-0003-architecture-and-study"
+    },
+    {
+      "id": "REF-0010",
+      "category": "programming",
+      "title": "Introduction to Algorithms",
+      "authors": [
+        "Thomas H. Cormen",
+        "Charles E. Leiserson",
+        "Ronald L. Rivest",
+        "Clifford Stein"
+      ],
+      "year": 2022,
+      "publication_type": "book",
+      "publisher_or_venue": "MIT Press",
+      "identifiers": {
+        "doi": null,
+        "isbn": "9780262046305"
+      },
+      "discovery": {
+        "source": "Open Library via Open Research MCP",
+        "method": "search_books: Introduction to Algorithms",
+        "queried_at": "2026-12-15"
+      },
+      "verification": {
+        "source": "Open Library via Open Research MCP",
+        "method": "lookup_isbn",
+        "queried_at": "2026-12-15",
+        "bibliographic_level": "A",
+        "existence_verified": true
+      },
+      "record_url": "https://openlibrary.org/works/OL4781294W",
+      "open_access": {
+        "status": "not_open_access",
+        "evidence": "Libro comercial; contenido no estudiado."
+      },
+      "quality_assessment": {
+        "overall_status": "preliminary",
+        "basis": "Texto universitario de referencia; evaluación basada en reputación, no en lectura para esta base.",
+        "doi_or_isbn_alone_is_quality_evidence": false,
+        "dimensions": {
+          "methodological_rigor": {
+            "status": "not_assessed",
+            "basis": "No se evaluaron métodos en profundidad salvo notas de contenido indicadas."
+          },
+          "currency": {
+            "status": "preliminary",
+            "basis": "Publicación de 2022; vigencia depende del tema y debe contrastarse con literatura posterior."
+          },
+          "relevance": {
+            "status": "preliminary",
+            "basis": "Relevante para la categoría programming según título, fuente y contexto de búsqueda."
+          },
+          "evidence_quality": {
+            "status": "not_assessed",
+            "basis": "La existencia bibliográfica no prueba fuerza de evidencia."
+          },
+          "limitations": {
+            "status": "recorded",
+            "basis": "Edición MIT Press catalogada en 2022."
+          }
+        }
+      },
+      "content_study": {
+        "status": "metadata_only",
+        "note_file": null,
+        "source_url": null,
+        "consulted_at": null,
+        "document_sha256": null,
+        "license_or_access_basis": "Libro comercial; contenido no estudiado."
+      },
+      "observations": "Edición MIT Press catalogada en 2022.",
+      "first_seen_cycle": "cycle-0001",
+      "last_updated_cycle": "cycle-0003-architecture-and-study"
+    },
+    {
+      "id": "REF-0011",
+      "category": "programming",
+      "title": "Structure and Interpretation of Computer Programs",
+      "authors": [
+        "Harold Abelson",
+        "Gerald Jay Sussman",
+        "Julie Sussman"
+      ],
+      "year": 1996,
+      "publication_type": "book",
+      "publisher_or_venue": "MIT Press",
+      "identifiers": {
+        "doi": null,
+        "isbn": "9780262510875"
+      },
+      "discovery": {
+        "source": "Open Library via Open Research MCP",
+        "method": "search_books: Structure and Interpretation of Computer Programs",
+        "queried_at": "2026-12-15"
+      },
+      "verification": {
+        "source": "Open Library via Open Research MCP",
+        "method": "lookup_isbn",
+        "queried_at": "2026-12-15",
+        "bibliographic_level": "A",
+        "existence_verified": true
+      },
+      "record_url": "https://openlibrary.org/works/OL3267304W",
+      "open_access": {
+        "status": "not_open_access",
+        "evidence": "No se verificó una versión completa legal abierta en este ciclo."
+      },
+      "quality_assessment": {
+        "overall_status": "preliminary",
+        "basis": "Texto clásico de programación; no se estudió contenido para esta base.",
+        "doi_or_isbn_alone_is_quality_evidence": false,
+        "dimensions": {
+          "methodological_rigor": {
+            "status": "not_assessed",
+            "basis": "No se evaluaron métodos en profundidad salvo notas de contenido indicadas."
+          },
+          "currency": {
+            "status": "preliminary",
+            "basis": "Publicación de 1996; vigencia depende del tema y debe contrastarse con literatura posterior."
+          },
+          "relevance": {
+            "status": "preliminary",
+            "basis": "Relevante para la categoría programming según título, fuente y contexto de búsqueda."
+          },
+          "evidence_quality": {
+            "status": "not_assessed",
+            "basis": "La existencia bibliográfica no prueba fuerza de evidencia."
+          },
+          "limitations": {
+            "status": "recorded",
+            "basis": "Registro por ISBN mostró un solo autor enlazado y editoriales duplicadas; la obra agrupa tres autores."
+          }
+        }
+      },
+      "content_study": {
+        "status": "metadata_only",
+        "note_file": null,
+        "source_url": null,
+        "consulted_at": null,
+        "document_sha256": null,
+        "license_or_access_basis": "No se verificó una versión completa legal abierta en este ciclo."
+      },
+      "observations": "Registro por ISBN mostró un solo autor enlazado y editoriales duplicadas; la obra agrupa tres autores.",
+      "first_seen_cycle": "cycle-0001",
+      "last_updated_cycle": "cycle-0003-architecture-and-study"
+    },
+    {
+      "id": "REF-0012",
+      "category": "computer_science",
+      "title": "Computer Networking",
+      "authors": [
+        "James F. Kurose",
+        "Keith W. Ross"
+      ],
+      "year": 2020,
+      "publication_type": "book",
+      "publisher_or_venue": "Pearson",
+      "identifiers": {
+        "doi": null,
+        "isbn": "9780136681557"
+      },
+      "discovery": {
+        "source": "Open Library via Open Research MCP",
+        "method": "search_books: Computer Networking Kurose Ross",
+        "queried_at": "2026-12-15"
+      },
+      "verification": {
+        "source": "Open Library via Open Research MCP",
+        "method": "lookup_isbn",
+        "queried_at": "2026-12-15",
+        "bibliographic_level": "A",
+        "existence_verified": true
+      },
+      "record_url": "https://openlibrary.org/works/OL56272W",
+      "open_access": {
+        "status": "not_open_access",
+        "evidence": "Libro comercial; contenido no estudiado."
+      },
+      "quality_assessment": {
+        "overall_status": "preliminary",
+        "basis": "Texto universitario de redes; calidad no evaluada por lectura en esta base.",
+        "doi_or_isbn_alone_is_quality_evidence": false,
+        "dimensions": {
+          "methodological_rigor": {
+            "status": "not_assessed",
+            "basis": "No se evaluaron métodos en profundidad salvo notas de contenido indicadas."
+          },
+          "currency": {
+            "status": "preliminary",
+            "basis": "Publicación de 2020; vigencia depende del tema y debe contrastarse con literatura posterior."
+          },
+          "relevance": {
+            "status": "preliminary",
+            "basis": "Relevante para la categoría computer_science según título, fuente y contexto de búsqueda."
+          },
+          "evidence_quality": {
+            "status": "not_assessed",
+            "basis": "La existencia bibliográfica no prueba fuerza de evidencia."
+          },
+          "limitations": {
+            "status": "recorded",
+            "basis": "Open Library informó primer año 1900, fecha imposible; ISBN resolvió a rental edition y un solo autor enlazado."
+          }
+        }
+      },
+      "content_study": {
+        "status": "metadata_only",
+        "note_file": null,
+        "source_url": null,
+        "consulted_at": null,
+        "document_sha256": null,
+        "license_or_access_basis": "Libro comercial; contenido no estudiado."
+      },
+      "observations": "Open Library informó primer año 1900, fecha imposible; ISBN resolvió a rental edition y un solo autor enlazado.",
+      "first_seen_cycle": "cycle-0001",
+      "last_updated_cycle": "cycle-0003-architecture-and-study"
+    }
+  ]
+}

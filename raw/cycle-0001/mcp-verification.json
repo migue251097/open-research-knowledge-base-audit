@@ -1,0 +1,643 @@
+{
+  "date": "2026-12-15",
+  "calls": [
+    {
+      "tool": "search_academic",
+      "arguments": {
+        "query": "Zero Trust Architecture NIST SP 800-207 Rose Borchert Mitchell Connelly",
+        "limit": 5
+      },
+      "result": {
+        "query": "Zero Trust Architecture NIST SP 800-207 Rose Borchert Mitchell Connelly",
+        "count": 10,
+        "results": [
+          {
+            "source": "OpenAlex",
+            "title": "Mitigasi Insider Threats Menggunakan Zero Trust Architecture (NIST SP 800-207) Pada Aplikasi Web",
+            "authors": [
+              "Aldiansyah Reksa Pratama Wicaksono",
+              "Andy Victor Pakpahan"
+            ],
+            "year": 2026,
+            "doi": null,
+            "type": "article",
+            "open_access": true,
+            "open_access_url": "https://ejournal.uin-suka.ac.id/saintek/cybersecurity/article/view/5874",
+            "landing_page_url": "https://ejournal.uin-suka.ac.id/saintek/cybersecurity/article/view/5874",
+            "cited_by": 0,
+            "record_url": "https://openalex.org/W7216194691"
+          },
+          {
+            "source": "OpenAlex",
+            "title": "Migrating to Zero Trust Architecture: Reviews and Challenges",
+            "authors": [
+              "Songpon Teerakanok",
+              "Tetsutaro Uehara",
+              "Atsuo Inomata"
+            ],
+            "year": 2021,
+            "doi": "https://doi.org/10.1155/2021/9947347",
+            "type": "article",
+            "open_access": true,
+            "open_access_url": "https://doi.org/10.1155/2021/9947347",
+            "landing_page_url": "https://doi.org/10.1155/2021/9947347",
+            "cited_by": 249,
+            "record_url": "https://openalex.org/W3165829082"
+          },
+          {
+            "source": "OpenAlex",
+            "title": "Implementing a zero trust architecture : high-level document",
+            "authors": [
+              "Oliver Borchert",
+              "Gema Howell",
+              "Alper Kerman",
+              "Scott Rose",
+              "Murugiah Souppaya"
+            ],
+            "year": 2025,
+            "doi": "https://doi.org/10.6028/nist.sp.1800-35",
+            "type": "report",
+            "open_access": true,
+            "open_access_url": "https://doi.org/10.6028/nist.sp.1800-35",
+            "landing_page_url": "https://doi.org/10.6028/nist.sp.1800-35",
+            "cited_by": 55,
+            "record_url": "https://openalex.org/W4410149242"
+          },
+          {
+            "source": "OpenAlex",
+            "title": "Measuring Zero Trust Maturity: An Evidence-Based Assessment Instrument Aligned with NIST SP 800-207, CISA's Maturity Model, and the 2024 Federal Milestone",
+            "authors": [
+              "Sujit Biswas",
+              "Md Monjurul Karim",
+              "Anindya Nag"
+            ],
+            "year": 2024,
+            "doi": "https://doi.org/10.68556/33e27m53",
+            "type": "article",
+            "open_access": true,
+            "open_access_url": "https://doi.org/10.68556/33e27m53",
+            "landing_page_url": "https://doi.org/10.68556/33e27m53",
+            "cited_by": 0,
+            "record_url": "https://openalex.org/W7225343174"
+          },
+          {
+            "source": "OpenAlex",
+            "title": "Operationalizing Zero Trust in Resource-Constrained Public-Sector and Social-Service Organizations: A Maturity Assessment Model Aligned to NIST SP 800-207, CISA ZTMM 2.0 and NIST CSF 2.0",
+            "authors": [
+              "Olabode Michael Soneye",
+              "Bolaji Ayeyemi"
+            ],
+            "year": 2026,
+            "doi": "https://doi.org/10.66592/v2hns2mc0",
+            "type": "article",
+            "open_access": true,
+            "open_access_url": "https://doi.org/10.66592/v2hns2mc0",
+            "landing_page_url": "https://doi.org/10.66592/v2hns2mc0",
+            "cited_by": 0,
+            "record_url": "https://openalex.org/W7225271756"
+          },
+          {
+            "source": "Crossref",
+            "title": "Zero Trust Architecture",
+            "authors": [
+              "Scott Rose",
+              "Oliver Borchert",
+              "Stu Mitchell",
+              "Sean Connelly"
+            ],
+            "year": 2020,
+            "doi": "10.6028/nist.sp.800-207",
+            "type": "report",
+            "record_url": "https://doi.org/10.6028/nist.sp.800-207",
+            "container": null
+          },
+          {
+            "source": "Crossref",
+            "title": "Zero Trust Architecture",
+            "authors": [
+              "Scott Rose",
+              "Oliver Borchert",
+              "Stu Mitchell",
+              "Sean Connelly"
+            ],
+            "year": 2020,
+            "doi": "10.6028/nist.sp.800-207-draft2",
+            "type": "posted-content",
+            "record_url": "https://doi.org/10.6028/nist.sp.800-207-draft2",
+            "container": null
+          },
+          {
+            "source": "Crossref",
+            "title": "Zero Trust Architecture",
+            "authors": [
+              "Scott Rose",
+              "Oliver Borchert",
+              "Stu Mitchell",
+              "Sean Connelly"
+            ],
+            "year": 2019,
+            "doi": "10.6028/nist.sp.800-207-draft",
+            "type": "posted-content",
+            "record_url": "https://doi.org/10.6028/nist.sp.800-207-draft",
+            "container": null
+          },
+          {
+            "source": "Crossref",
+            "title": "A Certainty-Based Approach to Implementing Zero Trust Architecture Using NIST SP 800-207 and NIST SP 1800-35",
+            "authors": [
+              "Young Choi"
+            ],
+            "year": 2025,
+            "doi": "10.5703/1288284318461",
+            "type": "journal-article",
+            "record_url": "https://doi.org/10.5703/1288284318461",
+            "container": "KAUPA Letters"
+          },
+          {
+            "source": "Crossref",
+            "title": "Zero Trust Microsegmentation for US Mid-Sized Manufacturing: An OT/IT Blueprint to Contain Ransomware, aligned to NIST CSF 2.0 & NIST SP 800-207",
+            "authors": [],
+            "year": 2025,
+            "doi": "10.48047/ijcnis.17.9.15",
+            "type": "journal-article",
+            "record_url": "https://doi.org/10.48047/ijcnis.17.9.15",
+            "container": "Inaternational Journal of Communication Networks and Information Security"
+          }
+        ]
+      }
+    },
+    {
+      "tool": "lookup_doi",
+      "arguments": {
+        "doi": "10.1109/TSE.2024.3368208"
+      },
+      "result": {
+        "title": "Software Testing With Large Language Models: Survey, Landscape, and Vision",
+        "authors": [
+          "Junjie Wang",
+          "Yuchao Huang",
+          "Chunyang Chen",
+          "Zhe Liu",
+          "Song Wang",
+          "Qing Wang"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2024,
+              4
+            ]
+          ]
+        },
+        "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+        "container": "IEEE Transactions on Software Engineering",
+        "type": "journal-article",
+        "doi": "10.1109/tse.2024.3368208",
+        "url": "https://doi.org/10.1109/tse.2024.3368208",
+        "abstract": null,
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2024,
+                  4,
+                  1
+                ]
+              ],
+              "date-time": "2024-04-01T00:00:00Z",
+              "timestamp": 1711929600000
+            },
+            "content-version": "vor",
+            "delay-in-days": 0,
+            "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2024,
+                  4,
+                  1
+                ]
+              ],
+              "date-time": "2024-04-01T00:00:00Z",
+              "timestamp": 1711929600000
+            },
+            "content-version": "stm-asf",
+            "delay-in-days": 0,
+            "URL": "https://doi.org/10.15223/policy-029"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2024,
+                  4,
+                  1
+                ]
+              ],
+              "date-time": "2024-04-01T00:00:00Z",
+              "timestamp": 1711929600000
+            },
+            "content-version": "stm-asf",
+            "delay-in-days": 0,
+            "URL": "https://doi.org/10.15223/policy-037"
+          }
+        ]
+      }
+    },
+    {
+      "tool": "lookup_doi",
+      "arguments": {
+        "doi": "10.1145/3777378"
+      },
+      "result": {
+        "title": "Graph Retrieval-Augmented Generation: A Survey",
+        "authors": [
+          "Boci Peng",
+          "Yun Zhu",
+          "Yongchao Liu",
+          "Xiaohe Bo",
+          "Haizhou Shi",
+          "Chuntao Hong",
+          "Yan Zhang",
+          "Siliang Tang"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2025,
+              12,
+              23
+            ]
+          ]
+        },
+        "publisher": "Association for Computing Machinery (ACM)",
+        "container": "ACM Transactions on Information Systems",
+        "type": "journal-article",
+        "doi": "10.1145/3777378",
+        "url": "https://doi.org/10.1145/3777378",
+        "abstract": "Recently, Retrieval-Augmented Generation (RAG) has achieved remarkable success in addressing the challenges of Large Language Models (LLMs) without necessitating retraining. By referencing an external knowledge base, RAG refines LLM outputs, effectively mitigating issues such as “hallucination,” lack of domain-specific knowledge, and outdated information. However, the complex structure of relationships among different entities in databases presents challenges for RAG systems. In response, GraphRAG leverages structural information across entities to enable more precise and comprehensive retrieval, capturing relational knowledge and facilitating more accurate, context-aware responses. Given the novelty and potential of GraphRAG, a systematic review of current technologies is imperative. This article provides the first comprehensive overview of GraphRAG methodologies. We formalize the GraphRAG workflow, encompassing Graph-Based Indexing, Graph-Guided Retrieval, and Graph-Enhanced Generation. We then outline the core technologies and training methods at each stage. Additionally, we examine downstream tasks, application domains, evaluation methodologies, and industrial use cases of GraphRAG. Finally, we explore future research directions to inspire further inquiries and advance progress in the field. In order to track recent progress, we set up a repository at https://github.com/pengboci/GraphRAG-Survey .",
+        "license": []
+      }
+    },
+    {
+      "tool": "lookup_doi",
+      "arguments": {
+        "doi": "10.1016/j.adhoc.2024.103414"
+      },
+      "result": {
+        "title": "Flexible zero trust architecture for the cybersecurity of industrial IoT infrastructures",
+        "authors": [
+          "Claudio Zanasi",
+          "Silvio Russo",
+          "Michele Colajanni"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2024,
+              4
+            ]
+          ]
+        },
+        "publisher": "Elsevier BV",
+        "container": "Ad Hoc Networks",
+        "type": "journal-article",
+        "doi": "10.1016/j.adhoc.2024.103414",
+        "url": "https://doi.org/10.1016/j.adhoc.2024.103414",
+        "abstract": null,
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2024,
+                  4,
+                  1
+                ]
+              ],
+              "date-time": "2024-04-01T00:00:00Z",
+              "timestamp": 1711929600000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2024,
+                  4,
+                  1
+                ]
+              ],
+              "date-time": "2024-04-01T00:00:00Z",
+              "timestamp": 1711929600000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.elsevier.com/legal/tdmrep-license"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2024,
+                  2,
+                  7
+                ]
+              ],
+              "date-time": "2024-02-07T00:00:00Z",
+              "timestamp": 1707264000000
+            },
+            "content-version": "vor",
+            "delay-in-days": 0,
+            "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+          }
+        ]
+      }
+    },
+    {
+      "tool": "lookup_doi",
+      "arguments": {
+        "doi": "10.1145/3714464"
+      },
+      "result": {
+        "title": "Research Directions in Software Supply Chain Security",
+        "authors": [
+          "Laurie Williams",
+          "Giacomo Benedetti",
+          "Sivana Hamer",
+          "Ranindya Paramitha",
+          "Imranur Rahman",
+          "Mahzabin Tamanna",
+          "Greg Tystahl",
+          "Nusrat Zahan",
+          "Patrick Morrison",
+          "Yasemin Acar",
+          "Michel Cukier",
+          "Christian Kästner"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2025,
+              5,
+              26
+            ]
+          ]
+        },
+        "publisher": "Association for Computing Machinery (ACM)",
+        "container": "ACM Transactions on Software Engineering and Methodology",
+        "type": "journal-article",
+        "doi": "10.1145/3714464",
+        "url": "https://doi.org/10.1145/3714464",
+        "abstract": "Reusable software libraries, frameworks, and components, such as those provided by open source ecosystems and third-party suppliers, accelerate digital innovation. However, recent years have shown almost exponential growth in attackers leveraging these software artifacts to launch software supply chain attacks. Past well-known software supply chain attacks include the SolarWinds, log4j, and xz utils incidents. Supply chain attacks are considered to have three major attack vectors: through vulnerabilities and malware accidentally or intentionally injected into open source and third-party dependencies/components/containers ; by infiltrating the build infrastructure during the build and deployment processes; and through targeted techniques aimed at the humans involved in software development, such as through social engineering. Plummeting trust in the software supply chain could decelerate digital innovation if the software industry reduces its use of open source and third-party artifacts to reduce risks. This article contains perspectives and knowledge obtained from intentional outreach with practitioners to understand their practical challenges and from extensive research efforts. We then provide an overview of current research efforts to secure the software supply chain. Finally, we propose a future research agenda to close software supply chain attack vectors and support the software industry.",
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2025,
+                  5,
+                  26
+                ]
+              ],
+              "date-time": "2025-05-26T00:00:00Z",
+              "timestamp": 1748217600000
+            },
+            "content-version": "vor",
+            "delay-in-days": 0,
+            "URL": "https://www.acm.org/publications/policies/copyright_policy#Background"
+          }
+        ]
+      }
+    },
+    {
+      "tool": "lookup_doi",
+      "arguments": {
+        "doi": "10.1038/nature14539"
+      },
+      "result": {
+        "title": "Deep learning",
+        "authors": [
+          "Yann LeCun",
+          "Yoshua Bengio",
+          "Geoffrey Hinton"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2015,
+              5,
+              27
+            ]
+          ]
+        },
+        "publisher": "Springer Science and Business Media LLC",
+        "container": "Nature",
+        "type": "journal-article",
+        "doi": "10.1038/nature14539",
+        "url": "https://doi.org/10.1038/nature14539",
+        "abstract": null,
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2015,
+                  5,
+                  27
+                ]
+              ],
+              "date-time": "2015-05-27T00:00:00Z",
+              "timestamp": 1432684800000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.springer.com/tdm"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2015,
+                  5,
+                  27
+                ]
+              ],
+              "date-time": "2015-05-27T00:00:00Z",
+              "timestamp": 1432684800000
+            },
+            "content-version": "vor",
+            "delay-in-days": 0,
+            "URL": "https://www.springer.com/tdm"
+          }
+        ]
+      }
+    },
+    {
+      "tool": "lookup_doi",
+      "arguments": {
+        "doi": "10.6028/NIST.SP.800-207"
+      },
+      "result": {
+        "title": "Zero Trust Architecture",
+        "authors": [
+          "Scott Rose",
+          "Oliver Borchert",
+          "Stu Mitchell",
+          "Sean Connelly"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2020,
+              8,
+              11
+            ]
+          ]
+        },
+        "publisher": "National Institute of Standards and Technology",
+        "container": null,
+        "type": "report",
+        "doi": "10.6028/nist.sp.800-207",
+        "url": "https://doi.org/10.6028/nist.sp.800-207",
+        "abstract": null,
+        "license": []
+      }
+    },
+    {
+      "tool": "lookup_isbn",
+      "arguments": {
+        "isbn": "9780134610993"
+      },
+      "result": {
+        "isbn": "9780134610993",
+        "title": "Artificial Intelligence",
+        "subtitle": "A Modern Approach",
+        "authors": [
+          "https://openlibrary.org/authors/OL440500A",
+          "https://openlibrary.org/authors/OL772166A"
+        ],
+        "publishers": [
+          "Pearson"
+        ],
+        "publish_date": "May 08, 2020",
+        "publish_places": [],
+        "number_of_pages": 1136,
+        "languages": [],
+        "subjects": [],
+        "catalog_url": "https://openlibrary.org/books/OL28002220M"
+      }
+    },
+    {
+      "tool": "lookup_isbn",
+      "arguments": {
+        "isbn": "9780262046305"
+      },
+      "result": {
+        "isbn": "9780262046305",
+        "title": "Introduction to Algorithms",
+        "subtitle": null,
+        "authors": [
+          "https://openlibrary.org/authors/OL1004780A",
+          "https://openlibrary.org/authors/OL3328609A",
+          "https://openlibrary.org/authors/OL2682480A",
+          "https://openlibrary.org/authors/OL2633511A"
+        ],
+        "publishers": [
+          "MIT Press"
+        ],
+        "publish_date": "2022",
+        "publish_places": [],
+        "number_of_pages": 1310,
+        "languages": [
+          "/languages/eng"
+        ],
+        "subjects": [],
+        "catalog_url": "https://openlibrary.org/books/OL34192801M"
+      }
+    },
+    {
+      "tool": "lookup_isbn",
+      "arguments": {
+        "isbn": "9781119642831"
+      },
+      "result": {
+        "isbn": "9781119642831",
+        "title": "Security Engineering",
+        "subtitle": "A Guide to Building Dependable Distributed Systems",
+        "authors": [
+          "https://openlibrary.org/authors/OL7576941A"
+        ],
+        "publishers": [
+          "Wiley & Sons, Incorporated, John"
+        ],
+        "publish_date": "2020",
+        "publish_places": [],
+        "number_of_pages": 1000,
+        "languages": [
+          "/languages/eng"
+        ],
+        "subjects": [],
+        "catalog_url": "https://openlibrary.org/books/OL29509472M"
+      }
+    },
+    {
+      "tool": "lookup_isbn",
+      "arguments": {
+        "isbn": "9780136681557"
+      },
+      "result": {
+        "isbn": "9780136681557",
+        "title": "Computer Networking [RENTAL EDITION]",
+        "subtitle": null,
+        "authors": [
+          "https://openlibrary.org/authors/OL2671348A"
+        ],
+        "publishers": [
+          "Pearson"
+        ],
+        "publish_date": "Mar 30, 2020",
+        "publish_places": [],
+        "number_of_pages": null,
+        "languages": [],
+        "subjects": [],
+        "catalog_url": "https://openlibrary.org/books/OL37876744M"
+      }
+    },
+    {
+      "tool": "lookup_isbn",
+      "arguments": {
+        "isbn": "9780262510875"
+      },
+      "result": {
+        "isbn": "9780262510875",
+        "title": "Structure and Interpretation of Computer Programs",
+        "subtitle": null,
+        "authors": [
+          "https://openlibrary.org/authors/OL532838A"
+        ],
+        "publishers": [
+          "MIT Press Ltd",
+          "M I T Press",
+          "MIT Press Ltd",
+          "M I T Press",
+          "McGraw-Hill Higher Education"
+        ],
+        "publish_date": "July 25th 1996",
+        "publish_places": [
+          "S. l"
+        ],
+        "number_of_pages": 683,
+        "languages": [],
+        "subjects": [],
+        "catalog_url": "https://openlibrary.org/books/OL15495574M"
+      }
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "cycles": [
+    {
+      "added_reference_ids": [
+        "REF-0001",
+        "REF-0002",
+        "REF-0003",
+        "REF-0004",
+        "REF-0005",
+        "REF-0006",
+        "REF-0007",
+        "REF-0008",
+        "REF-0009",
+        "REF-0010",
+        "REF-0011",
+        "REF-0012"
+      ],
+      "automatic": false,
+      "date": "2026-12-15",
+      "discarded_or_not_promoted": [
+        {
+          "reason": "Candidate level B pending DOI verification and quality assessment",
+          "topic": "CRISPR genome editing review"
+        },
+        {
+          "reason": "Initial results were preprints or zero-citation reviews; level C",
+          "topic": "Quantum error correction review"
+        }
+      ],
+      "duplicates_or_problems": [
+        "Open Library duplicate edition records for The Web Application Hacker's Handbook",
+        "Open Library first_publish_year 1900 for Computer Networking",
+        "OpenAlex truncated author lists"
+      ],
+      "evidence": [
+        "raw/cycle-0001/mcp-initial-searches.json",
+        "raw/cycle-0001/mcp-verification.json",
+        "raw/cycle-0001/manifest.json"
+      ],
+      "id": "cycle-0001",
+      "modified_reference_ids": [],
+      "type": "initial_exploration"
+    },
+    {
+      "added_reference_ids": [],
+      "automatic": false,
+      "date": "2026-12-15",
+      "discarded_or_not_promoted": [],
+      "duplicates_or_problems": [],
+      "evidence": [
+        "references.json schema 2.0",
+        "notes/REF-0005-nist-sp-800-207.md"
+      ],
+      "id": "cycle-0002-architecture",
+      "modified_reference_ids": [
+        "REF-0001",
+        "REF-0002",
+        "REF-0003",
+        "REF-0004",
+        "REF-0005",
+        "REF-0006",
+        "REF-0007",
+        "REF-0008",
+        "REF-0009",
+        "REF-0010",
+        "REF-0011",
+        "REF-0012"
+      ],
+      "type": "architecture_correction"
+    },
+    {
+      "id": "cycle-0003-architecture-and-study",
+      "date": "2026-12-15",
+      "type": "architecture_improvement_and_content_study",
+      "automatic": false,
+      "added_reference_ids": [],
+      "modified_reference_ids": [
+        "REF-0005",
+        "REF-0006"
+      ],
+      "duplicates_or_problems": [],
+      "discarded_or_not_promoted": [],
+      "evidence": [
+        "notes/REF-0005-nist-sp-800-207.md",
+        "notes/REF-0006-flexible-zero-trust-iiot.md",
+        "references.json schema 2.1"
+      ]
+    },
+    {
+      "id": "cycle-0004-corrections-v2.2",
+      "date": "2026-12-15",
+      "type": "consistency_corrections",
+      "automatic": false,
+      "added_reference_ids": [],
+      "modified_reference_ids": [
+        "REF-0006"
+      ],
+      "duplicates_or_problems": [
+        "REF-0006 observations contradecía content_study.status",
+        "Puntos duplicados en líneas Copia conservada de dos notas"
+      ],
+      "discarded_or_not_promoted": [],
+      "evidence": [
+        "references.json schema 2.2",
+        "notes/REF-0005-nist-sp-800-207.md",
+        "notes/REF-0006-flexible-zero-trust-iiot.md"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Open Research reference v2.1",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "updated",
+    "references"
+  ],
+  "properties": {
+    "references": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "category",
+          "title",
+          "authors",
+          "year",
+          "publication_type",
+          "publisher_or_venue",
+          "identifiers",
+          "discovery",
+          "verification",
+          "record_url",
+          "open_access",
+          "quality_assessment",
+          "content_study",
+          "observations",
+          "first_seen_cycle",
+          "last_updated_cycle"
+        ],
+        "properties": {
+          "quality_assessment": {
+            "type": "object",
+            "required": [
+              "overall_status",
+              "basis",
+              "dimensions"
+            ]
+          },
+          "content_study": {
+            "type": "object",
+            "required": [
+              "status",
+              "source_url",
+              "consulted_at",
+              "document_sha256",
+              "license_or_access_basis"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
