@@ -9,7 +9,7 @@
 - SHA-256 del documento estudiado: 5d09e5e5be262bc1e4fd5d01b19db547b74433d4ac313e4fc276801c6e29e8f8
 - Copia conservada: `documents/REF-0006-flexible-zero-trust-iiot.pdf`.
 - Acceso legal: artículo open access bajo CC BY-NC-ND 4.0, según Crossref y la primera página del PDF.
-- Alcance real de lectura: resumen, introducción, trabajo relacionado parcial, sección 3, partes de la sección 4, sección 5, sección 6 y conclusiones. No se afirma lectura línea por línea de todo el artículo ni revisión de todas las referencias.
+- Alcance real de lectura: resumen, introducción, trabajo relacionado parcial, sección 3, sección 4 completa en lo sustancial con detalle 4.1-4.4 en cycle-0006, Figuras 3-14, Tabla 1, sección 5, sección 6 y conclusiones. No se afirma lectura línea por línea de todo el artículo ni revisión de todas las referencias.
 
 ## Problema
 
@@ -64,7 +64,40 @@ Resultados reportados:
 - **Calidad de evidencia:** moderada preliminar; resultados de testbed y logs, sin dataset público en el artículo.
 - **Limitaciones:** emulación, dependencia de Nebula, cuello de botella de configuración, propagación y dispositivos legados.
 
+## Ampliación cycle-0006: secciones 4.1-4.4, figuras y tabla
+
+Fecha de esta ampliación: 2026-12-15. Base canónica: repositorio GitHub commit `b811fb05693902c52eb5c6a4c92ddff2e68dde8f`; no se usó el ZIP de Drive.
+
+### 4.1 Infraestructura del testbed
+
+- Servicios NEST y clientes Linux en Microsoft Azure; Lighthouse en Raspberry Pi 4b; cliente Windows en PC real; cliente Android en smartphone. Fuente: sección 4.1, página 5; Figura 4, página 6.
+- VM Azure B1ls de 512 MB RAM y 1 vCPU para la mayoría; gestión de configuración en B2s de 2 vCPU y 4 GB. La elección busca mostrar bajo overhead, pero no reproduce PLCs, protocolos OT ni restricciones físicas de planta. Fuente: sección 4.1, página 5.
+- Redes virtuales con denegación entrante por defecto, excepción UDP 4242 de Nebula; NEST expone 8080 a Internet para enrollment/re-enrollment; configuración y CA quedan en red aislada accesible solo por NEST. Fuente: sección 4.1, página 5; Figura 3, página 6.
+
+### 4.2 Clientes
+
+- Cliente NEST como daemon junto a Nebula; gestiona comunicaciones con NEST y la interfaz, incluidas actualizaciones y renovación. Está escrito en Go por portabilidad a MIPS/ARM y compilación cruzada. Fuente: sección 4.2, páginas 6 a 7; Figura 5, página 7.
+- Autenticación cliente-servicio con token secreto derivado por HMAC del hostname con clave simétrica de 256 bits. El alcance se limita al recurso, pero el artículo asume que el token inicial puede provisionarse de forma segura y no codifica un proceso único de gestión de secretos. Esa asunción es una limitación operativa relevante. Fuente: sección 4.2, página 7.
+
+### 4.3 Gestión de configuración
+
+- Biblioteca Dhall con tipos para recursos, CA, grupos y reglas; funciones auxiliares y validación estructural durante type-checking antes del despliegue. Fuente: sección 4.3, página 7.
+- Definición central con campos `hosts`, `groups` y `connections`; Figura 6 muestra políticas SSH para grupo `andr` y TCP para grupo `lin`, modularidad por archivos importados. Fuente: sección 4.3, página 7; Figura 6, página 8.
+- Herramienta de automatización genera configuraciones por nodo y valida CSR contra la configuración para prevenir escalada de privilegios antes de firmar. Fuente: sección 4.3, página 7.
+
+### 4.4 Autoridad de certificación
+
+- Certificados Nebula no X.509; PKI personalizada para NCSR, generación de claves y metadatos. CA en red Nebula aislada, accesible solo desde NEST. Fuente: sección 4.4, página 8.
+- Nebula no soporta CRL tradicionales: usa blacklist en configuración, base de clientes autorizados, ventanas cortas de validez y detención de renovación al retirar la clave pública. La revocación efectiva depende de propagar configuración/blacklist y de la expiración. Fuente: sección 4.4, página 8.
+- Un nodo puede confiar en múltiples CA, lo que habilita federación/respaldo y transición ante expiración o compromiso, pero exige gobernanza de confianza entre CA. Fuente: sección 4.4, página 8.
+
+### Figuras y Tabla 1 revisadas
+
+- Figuras 3-6: arquitectura, testbed, recursos y ejemplo de configuración. Figuras 7-10: enrollment/re-enrollment y logs. Figura 11: setup de rendimiento. Figuras 12-14: tiempos de respuesta con 50, 150 y 300 clientes, comparación visual contra línea base. Páginas 6 a 12.
+- Tabla 1: 1 GB/1 vCPU, 50 conexiones, CPU 18,4 % y RAM 1,5 %; 4 GB/2 vCPU, 200 conexiones, CPU 12,8 % y RAM <1 %; 8 GB/2 vCPU, >300 conexiones, CPU 15,1 % y RAM <1 %. Página 10.
+- Las figuras muestran ventaja reportada frente a línea base, pero el artículo no publica dataset ni intervalos de confianza en el texto revisado; no deben extrapolarse a control OT en tiempo real sin validación local.
+
 ## Pendiente
 
-- Revisar en detalle secciones 4.1 a 4.4 y figuras/tablas completas antes de usar cifras fuera de contexto.
-- Contrastar con literatura posterior a 2024 y con guías NIST/OT antes de recomendar implementación.
+- Revisar línea por línea todas las referencias del artículo y reproducir el prototipo antes de recomendar implementación.
+- Validar en entorno OT representativo: protocolos industriales, latencia determinista, seguridad física, revocación, compromiso de token/CA/NEST y operación sin conectividad.

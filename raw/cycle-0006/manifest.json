@@ -1,0 +1,18 @@
+{
+  "cycle": "cycle-0006-zero-trust-iiot",
+  "date": "2026-12-15",
+  "base_commit": "b811fb05693902c52eb5c6a4c92ddff2e68dde8f",
+  "note": "Respuestas exactas devueltas por Open Research MCP, ya normalizadas por el servidor; no payloads crudos sin procesar de OpenAlex/Crossref.",
+  "files": [
+    {
+      "path": "raw/cycle-0006/mcp-searches.json",
+      "bytes": 87006,
+      "sha256": "6917f43188ef3e2276d5955582f65accbbf66a51088d70f187cba121c93d9d35"
+    },
+    {
+      "path": "raw/cycle-0006/mcp-verification.json",
+      "bytes": 16270,
+      "sha256": "014bb430fd49d33f30b8601f557dacf7dfd0a9363dfa8f83581bc6289968a752"
+    }
+  ]
+}

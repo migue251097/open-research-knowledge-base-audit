@@ -428,12 +428,12 @@
           },
           "limitations": {
             "status": "recorded",
-            "basis": "Testbed emulado, dependencia de Nebula, servicio de configuración como posible cuello de botella, propagación no instantánea y modo unsafe para dispositivos sin soporte."
+            "basis": "Testbed Azure/dispositivos personales y Kubernetes, no planta industrial real; dependencia de Nebula, token inicial asumido provisionado de forma segura, CA/NEST/configuración críticos, propagación no instantánea, modo unsafe y datos a pedido."
           }
         }
       },
       "content_study": {
-        "status": "partial_sections_studied",
+        "status": "sections_studied_including_4_1_to_4_4_figures_tables",
         "note_file": "notes/REF-0006-flexible-zero-trust-iiot.md",
         "source_url": "https://cris.unibo.it/bitstream/11585/958250/1/1-s2.0-S1570870524000258-main.pdf",
         "consulted_at": "2026-12-15",
@@ -441,9 +441,9 @@
         "license_or_access_basis": "Artículo open access CC BY-NC-ND 4.0 según Crossref y el PDF.",
         "document_file": "documents/REF-0006-flexible-zero-trust-iiot.pdf"
       },
-      "observations": "Licencia CC BY-NC-ND 4.0 informada por Crossref y el PDF; contenido estudiado parcialmente por secciones, con nota trazable en notes/REF-0006-flexible-zero-trust-iiot.md.",
+      "observations": "Licencia CC BY-NC-ND 4.0; en cycle-0006 se estudiaron en detalle secciones 4.1-4.4, Figuras 3-14 y Tabla 1. Persisten límites: testbed emulado/cloud, sin planta real, datos a pedido y sin revisión línea por línea de todas las referencias.",
       "first_seen_cycle": "cycle-0001",
-      "last_updated_cycle": "cycle-0004-corrections-v2.2"
+      "last_updated_cycle": "cycle-0006-zero-trust-iiot"
     },
     {
       "id": "REF-0007",
@@ -882,6 +882,659 @@
       "observations": "Open Library informó primer año 1900, fecha imposible; ISBN resolvió a rental edition y un solo autor enlazado.",
       "first_seen_cycle": "cycle-0001",
       "last_updated_cycle": "cycle-0003-architecture-and-study"
+    },
+    {
+      "id": "REF-0013",
+      "category": "cybersecurity",
+      "title": "A Zero Trust Architecture for Critical Operational Technology Systems",
+      "authors": [
+        "Meng Wee Song",
+        "Thuy Nguyen",
+        "Cynthia Irvine"
+      ],
+      "year": 2025,
+      "publication_type": "proceedings-article",
+      "publisher_or_venue": "Proceedings of the Annual Hawaii International Conference on System Sciences",
+      "identifiers": {
+        "doi": "10.24251/hicss.2025.849",
+        "isbn": null
+      },
+      "discovery": {
+        "source": "OpenAlex/Crossref via Open Research MCP",
+        "method": "search_academic cycle-0006 zero trust IIoT/OT/ICS",
+        "queried_at": "2026-12-15"
+      },
+      "verification": {
+        "source": "Crossref via Open Research MCP",
+        "method": "lookup_doi",
+        "queried_at": "2026-12-15",
+        "bibliographic_level": "A",
+        "existence_verified": true
+      },
+      "record_url": "https://doi.org/10.24251/hicss.2025.849",
+      "open_access": {
+        "status": "open_license_reported",
+        "evidence": "Repositorio HICSS/ScholarSpace indica CC BY-NC-ND 4.0; no se conservó PDF en este ciclo."
+      },
+      "quality_assessment": {
+        "overall_status": "case_evaluation",
+        "basis": "Modelo ZT-OT evaluado con casos de acceso remoto y BYOD en un sistema OT de tratamiento de agua, según resumen oficial HICSS.",
+        "doi_or_isbn_alone_is_quality_evidence": false,
+        "dimensions": {
+          "methodological_rigor": {
+            "status": "case_evaluation",
+            "basis": "Modelo ZT-OT evaluado con casos de acceso remoto y BYOD en un sistema OT de tratamiento de agua, según resumen oficial HICSS."
+          },
+          "currency": {
+            "status": "current",
+            "basis": "Publicado en 2025."
+          },
+          "relevance": {
+            "status": "high_for_zero_trust_iiot_ot",
+            "basis": "Relevante para Zero Trust en IIoT, OT o ICS."
+          },
+          "evidence_quality": {
+            "status": "preliminary_metadata_and_abstract",
+            "basis": "Clasificación por metadatos Crossref y resumen disponible; no se afirma estudio completo salvo nota expresa."
+          },
+          "limitations": {
+            "status": "recorded",
+            "basis": "Estudio de caso/evaluación aplicada, no prueba general para toda planta OT; limitaciones con componentes legados y operación normal."
+          }
+        }
+      },
+      "content_study": {
+        "status": "metadata_only",
+        "note_file": null,
+        "source_url": "https://doi.org/10.24251/hicss.2025.849",
+        "consulted_at": "2026-12-15",
+        "document_sha256": null,
+        "license_or_access_basis": "Repositorio HICSS/ScholarSpace indica CC BY-NC-ND 4.0; no se conservó PDF en este ciclo."
+      },
+      "observations": "Estudio de caso/evaluación aplicada, no prueba general para toda planta OT; limitaciones con componentes legados y operación normal.",
+      "first_seen_cycle": "cycle-0006-zero-trust-iiot",
+      "last_updated_cycle": "cycle-0006-zero-trust-iiot"
+    },
+    {
+      "id": "REF-0014",
+      "category": "cybersecurity",
+      "title": "Advancing Zero Trust Security in Industrial IoT (IIoT): A Machine Learning Perspective",
+      "authors": [
+        "Sanjana Shah",
+        "Gurmeet Chohan",
+        "Sabiya Masthanali",
+        "Syed Muhammad Danish",
+        "Yazan Otoum"
+      ],
+      "year": 2025,
+      "publication_type": "proceedings-article",
+      "publisher_or_venue": "2025 IEEE/ACIS 29th International Conference on Software Engineering, Artificial Intelligence, Networking and Parallel/Distributed Computing (SNPD)",
+      "identifiers": {
+        "doi": "10.1109/snpd65828.2025.11254972",
+        "isbn": null
+      },
+      "discovery": {
+        "source": "OpenAlex/Crossref via Open Research MCP",
+        "method": "search_academic cycle-0006 zero trust IIoT/OT/ICS",
+        "queried_at": "2026-12-15"
+      },
+      "verification": {
+        "source": "Crossref via Open Research MCP",
+        "method": "lookup_doi",
+        "queried_at": "2026-12-15",
+        "bibliographic_level": "A",
+        "existence_verified": true
+      },
+      "record_url": "https://doi.org/10.1109/snpd65828.2025.11254972",
+      "open_access": {
+        "status": "not_reported_open",
+        "evidence": "Crossref no registra licencia abierta de versión de registro."
+      },
+      "quality_assessment": {
+        "overall_status": "conceptual_or_perspective_provisional",
+        "basis": "Título y metadatos indican perspectiva ML; Crossref no aportó resumen, por lo que no se clasifica como experimental demostrado.",
+        "doi_or_isbn_alone_is_quality_evidence": false,
+        "dimensions": {
+          "methodological_rigor": {
+            "status": "conceptual_or_perspective_provisional",
+            "basis": "Título y metadatos indican perspectiva ML; Crossref no aportó resumen, por lo que no se clasifica como experimental demostrado."
+          },
+          "currency": {
+            "status": "current",
+            "basis": "Publicado en 2025."
+          },
+          "relevance": {
+            "status": "high_for_zero_trust_iiot_ot",
+            "basis": "Relevante para Zero Trust en IIoT, OT o ICS."
+          },
+          "evidence_quality": {
+            "status": "preliminary_metadata_and_abstract",
+            "basis": "Clasificación por metadatos Crossref y resumen disponible; no se afirma estudio completo salvo nota expresa."
+          },
+          "limitations": {
+            "status": "recorded",
+            "basis": "Pendiente leer texto completo legalmente accesible para clasificar método y evidencia."
+          }
+        }
+      },
+      "content_study": {
+        "status": "metadata_only",
+        "note_file": null,
+        "source_url": "https://doi.org/10.1109/snpd65828.2025.11254972",
+        "consulted_at": "2026-12-15",
+        "document_sha256": null,
+        "license_or_access_basis": "Crossref no registra licencia abierta de versión de registro."
+      },
+      "observations": "Pendiente leer texto completo legalmente accesible para clasificar método y evidencia.",
+      "first_seen_cycle": "cycle-0006-zero-trust-iiot",
+      "last_updated_cycle": "cycle-0006-zero-trust-iiot"
+    },
+    {
+      "id": "REF-0015",
+      "category": "cybersecurity",
+      "title": "On Using Zero Trust to Securing Industrial Control Systems in the Power Systems Industry",
+      "authors": [
+        "Abdallah Farraj"
+      ],
+      "year": 2025,
+      "publication_type": "proceedings-article",
+      "publisher_or_venue": "2025 IEEE Texas Power and Energy Conference (TPEC)",
+      "identifiers": {
+        "doi": "10.1109/tpec63981.2025.10906998",
+        "isbn": null
+      },
+      "discovery": {
+        "source": "OpenAlex/Crossref via Open Research MCP",
+        "method": "search_academic cycle-0006 zero trust IIoT/OT/ICS",
+        "queried_at": "2026-12-15"
+      },
+      "verification": {
+        "source": "Crossref via Open Research MCP",
+        "method": "lookup_doi",
+        "queried_at": "2026-12-15",
+        "bibliographic_level": "A",
+        "existence_verified": true
+      },
+      "record_url": "https://doi.org/10.1109/tpec63981.2025.10906998",
+      "open_access": {
+        "status": "not_reported_open",
+        "evidence": "Crossref no registra licencia abierta de versión de registro."
+      },
+      "quality_assessment": {
+        "overall_status": "conceptual_overview",
+        "basis": "Resumen describe panorama, adaptación de principios y recomendaciones para ICS eléctricos; no experimento propio identificado.",
+        "doi_or_isbn_alone_is_quality_evidence": false,
+        "dimensions": {
+          "methodological_rigor": {
+            "status": "conceptual_overview",
+            "basis": "Resumen describe panorama, adaptación de principios y recomendaciones para ICS eléctricos; no experimento propio identificado."
+          },
+          "currency": {
+            "status": "current",
+            "basis": "Publicado en 2025."
+          },
+          "relevance": {
+            "status": "high_for_zero_trust_iiot_ot",
+            "basis": "Relevante para Zero Trust en IIoT, OT o ICS."
+          },
+          "evidence_quality": {
+            "status": "preliminary_metadata_and_abstract",
+            "basis": "Clasificación por metadatos Crossref y resumen disponible; no se afirma estudio completo salvo nota expresa."
+          },
+          "limitations": {
+            "status": "recorded",
+            "basis": "Propuesta/overview: no presentar recomendaciones como resultados demostrados."
+          }
+        }
+      },
+      "content_study": {
+        "status": "metadata_only",
+        "note_file": null,
+        "source_url": "https://doi.org/10.1109/tpec63981.2025.10906998",
+        "consulted_at": "2026-12-15",
+        "document_sha256": null,
+        "license_or_access_basis": "Crossref no registra licencia abierta de versión de registro."
+      },
+      "observations": "Propuesta/overview: no presentar recomendaciones como resultados demostrados.",
+      "first_seen_cycle": "cycle-0006-zero-trust-iiot",
+      "last_updated_cycle": "cycle-0006-zero-trust-iiot"
+    },
+    {
+      "id": "REF-0016",
+      "category": "cybersecurity",
+      "title": "Securing Industrial IoT with Zero Trust: A Framework for Critical Infrastructure",
+      "authors": [
+        "Lalit Kumar",
+        "Kiran Singh Sisodiya Bais",
+        "Suman Lata"
+      ],
+      "year": 2025,
+      "publication_type": "proceedings-article",
+      "publisher_or_venue": "2025 International Conference on Information, Implementation, and Innovation in Technology (I2ITCON)",
+      "identifiers": {
+        "doi": "10.1109/i2itcon65200.2025.11210610",
+        "isbn": null
+      },
+      "discovery": {
+        "source": "OpenAlex/Crossref via Open Research MCP",
+        "method": "search_academic cycle-0006 zero trust IIoT/OT/ICS",
+        "queried_at": "2026-12-15"
+      },
+      "verification": {
+        "source": "Crossref via Open Research MCP",
+        "method": "lookup_doi",
+        "queried_at": "2026-12-15",
+        "bibliographic_level": "A",
+        "existence_verified": true
+      },
+      "record_url": "https://doi.org/10.1109/i2itcon65200.2025.11210610",
+      "open_access": {
+        "status": "not_reported_open",
+        "evidence": "Crossref no registra licencia abierta de versión de registro."
+      },
+      "quality_assessment": {
+        "overall_status": "conceptual_framework_provisional",
+        "basis": "Título indica framework; Crossref no aportó resumen para verificar evaluación experimental.",
+        "doi_or_isbn_alone_is_quality_evidence": false,
+        "dimensions": {
+          "methodological_rigor": {
+            "status": "conceptual_framework_provisional",
+            "basis": "Título indica framework; Crossref no aportó resumen para verificar evaluación experimental."
+          },
+          "currency": {
+            "status": "current",
+            "basis": "Publicado en 2025."
+          },
+          "relevance": {
+            "status": "high_for_zero_trust_iiot_ot",
+            "basis": "Relevante para Zero Trust en IIoT, OT o ICS."
+          },
+          "evidence_quality": {
+            "status": "preliminary_metadata_and_abstract",
+            "basis": "Clasificación por metadatos Crossref y resumen disponible; no se afirma estudio completo salvo nota expresa."
+          },
+          "limitations": {
+            "status": "recorded",
+            "basis": "Pendiente texto completo para distinguir propuesta, prototipo o evaluación."
+          }
+        }
+      },
+      "content_study": {
+        "status": "metadata_only",
+        "note_file": null,
+        "source_url": "https://doi.org/10.1109/i2itcon65200.2025.11210610",
+        "consulted_at": "2026-12-15",
+        "document_sha256": null,
+        "license_or_access_basis": "Crossref no registra licencia abierta de versión de registro."
+      },
+      "observations": "Pendiente texto completo para distinguir propuesta, prototipo o evaluación.",
+      "first_seen_cycle": "cycle-0006-zero-trust-iiot",
+      "last_updated_cycle": "cycle-0006-zero-trust-iiot"
+    },
+    {
+      "id": "REF-0017",
+      "category": "cybersecurity",
+      "title": "Zero Trust Architecture: A Systematic Literature Review",
+      "authors": [
+        "Muhammad Liman Gambo",
+        "Ahmad Almulhem"
+      ],
+      "year": 2025,
+      "publication_type": "journal-article",
+      "publisher_or_venue": "Journal of Network and Systems Management",
+      "identifiers": {
+        "doi": "10.1007/s10922-025-09998-x",
+        "isbn": null
+      },
+      "discovery": {
+        "source": "OpenAlex/Crossref via Open Research MCP",
+        "method": "search_academic cycle-0006 zero trust IIoT/OT/ICS",
+        "queried_at": "2026-12-15"
+      },
+      "verification": {
+        "source": "Crossref via Open Research MCP",
+        "method": "lookup_doi",
+        "queried_at": "2026-12-15",
+        "bibliographic_level": "A",
+        "existence_verified": true
+      },
+      "record_url": "https://doi.org/10.1007/s10922-025-09998-x",
+      "open_access": {
+        "status": "not_reported_open",
+        "evidence": "Crossref solo registra licencias TDM, no licencia abierta de lectura."
+      },
+      "quality_assessment": {
+        "overall_status": "systematic_literature_review",
+        "basis": "Revisión sistemática según título y metadatos; no evaluada en detalle en este ciclo.",
+        "doi_or_isbn_alone_is_quality_evidence": false,
+        "dimensions": {
+          "methodological_rigor": {
+            "status": "systematic_literature_review",
+            "basis": "Revisión sistemática según título y metadatos; no evaluada en detalle en este ciclo."
+          },
+          "currency": {
+            "status": "current",
+            "basis": "Publicado en 2025."
+          },
+          "relevance": {
+            "status": "high_for_zero_trust_iiot_ot",
+            "basis": "Relevante para Zero Trust en IIoT, OT o ICS."
+          },
+          "evidence_quality": {
+            "status": "preliminary_metadata_and_abstract",
+            "basis": "Clasificación por metadatos Crossref y resumen disponible; no se afirma estudio completo salvo nota expresa."
+          },
+          "limitations": {
+            "status": "recorded",
+            "basis": "Útil para mapa bibliográfico; no evidencia experimental primaria."
+          }
+        }
+      },
+      "content_study": {
+        "status": "metadata_only",
+        "note_file": null,
+        "source_url": "https://doi.org/10.1007/s10922-025-09998-x",
+        "consulted_at": "2026-12-15",
+        "document_sha256": null,
+        "license_or_access_basis": "Crossref solo registra licencias TDM, no licencia abierta de lectura."
+      },
+      "observations": "Útil para mapa bibliográfico; no evidencia experimental primaria.",
+      "first_seen_cycle": "cycle-0006-zero-trust-iiot",
+      "last_updated_cycle": "cycle-0006-zero-trust-iiot"
+    },
+    {
+      "id": "REF-0018",
+      "category": "cybersecurity",
+      "title": "A Review and Comparative Analysis of Relevant Approaches of Zero Trust Network Model",
+      "authors": [
+        "Poonam Dhiman",
+        "Neha Saini",
+        "Yonis Gulzar",
+        "Sherzod Turaev",
+        "Amandeep Kaur",
+        "Khair Ul Nisa",
+        "Yasir Hamid"
+      ],
+      "year": 2024,
+      "publication_type": "journal-article",
+      "publisher_or_venue": "Sensors",
+      "identifiers": {
+        "doi": "10.3390/s24041328",
+        "isbn": null
+      },
+      "discovery": {
+        "source": "OpenAlex/Crossref via Open Research MCP",
+        "method": "search_academic cycle-0006 zero trust IIoT/OT/ICS",
+        "queried_at": "2026-12-15"
+      },
+      "verification": {
+        "source": "Crossref via Open Research MCP",
+        "method": "lookup_doi",
+        "queried_at": "2026-12-15",
+        "bibliographic_level": "A",
+        "existence_verified": true
+      },
+      "record_url": "https://doi.org/10.3390/s24041328",
+      "open_access": {
+        "status": "open_license_reported",
+        "evidence": "Crossref registra CC BY 4.0 para versión de registro."
+      },
+      "quality_assessment": {
+        "overall_status": "review_comparative",
+        "basis": "Survey/revisión comparativa con resumen Crossref; acceso abierto CC BY 4.0.",
+        "doi_or_isbn_alone_is_quality_evidence": false,
+        "dimensions": {
+          "methodological_rigor": {
+            "status": "review_comparative",
+            "basis": "Survey/revisión comparativa con resumen Crossref; acceso abierto CC BY 4.0."
+          },
+          "currency": {
+            "status": "current",
+            "basis": "Publicado en 2024."
+          },
+          "relevance": {
+            "status": "high_for_zero_trust_iiot_ot",
+            "basis": "Relevante para Zero Trust en IIoT, OT o ICS."
+          },
+          "evidence_quality": {
+            "status": "preliminary_metadata_and_abstract",
+            "basis": "Clasificación por metadatos Crossref y resumen disponible; no se afirma estudio completo salvo nota expresa."
+          },
+          "limitations": {
+            "status": "recorded",
+            "basis": "Revisión general Zero Trust, no específica de planta OT; no se conservó PDF ni se estudió completo."
+          }
+        }
+      },
+      "content_study": {
+        "status": "metadata_only",
+        "note_file": null,
+        "source_url": "https://doi.org/10.3390/s24041328",
+        "consulted_at": "2026-12-15",
+        "document_sha256": null,
+        "license_or_access_basis": "Crossref registra CC BY 4.0 para versión de registro."
+      },
+      "observations": "Revisión general Zero Trust, no específica de planta OT; no se conservó PDF ni se estudió completo.",
+      "first_seen_cycle": "cycle-0006-zero-trust-iiot",
+      "last_updated_cycle": "cycle-0006-zero-trust-iiot"
+    },
+    {
+      "id": "REF-0019",
+      "category": "cybersecurity",
+      "title": "Securing Industrial IoT Device through Trusted Remote Attestation (TRA) to align with Zero Trust Principle",
+      "authors": [
+        "Alan Budiyanto",
+        "Muhammad Salman"
+      ],
+      "year": 2025,
+      "publication_type": "proceedings-article",
+      "publisher_or_venue": "2025 International Conference on Information Technology and Computing (ICITCOM)",
+      "identifiers": {
+        "doi": "10.1109/icitcom66635.2025.11264937",
+        "isbn": null
+      },
+      "discovery": {
+        "source": "OpenAlex/Crossref via Open Research MCP",
+        "method": "search_academic cycle-0006 zero trust IIoT/OT/ICS",
+        "queried_at": "2026-12-15"
+      },
+      "verification": {
+        "source": "Crossref via Open Research MCP",
+        "method": "lookup_doi",
+        "queried_at": "2026-12-15",
+        "bibliographic_level": "A",
+        "existence_verified": true
+      },
+      "record_url": "https://doi.org/10.1109/icitcom66635.2025.11264937",
+      "open_access": {
+        "status": "not_reported_open",
+        "evidence": "Crossref no registra licencia abierta de versión de registro."
+      },
+      "quality_assessment": {
+        "overall_status": "implementation_discussed_provisional",
+        "basis": "Resumen institucional indica propuesta TRA e implementación práctica discutida; alcance experimental no verificado en texto completo.",
+        "doi_or_isbn_alone_is_quality_evidence": false,
+        "dimensions": {
+          "methodological_rigor": {
+            "status": "implementation_discussed_provisional",
+            "basis": "Resumen institucional indica propuesta TRA e implementación práctica discutida; alcance experimental no verificado en texto completo."
+          },
+          "currency": {
+            "status": "current",
+            "basis": "Publicado en 2025."
+          },
+          "relevance": {
+            "status": "high_for_zero_trust_iiot_ot",
+            "basis": "Relevante para Zero Trust en IIoT, OT o ICS."
+          },
+          "evidence_quality": {
+            "status": "preliminary_metadata_and_abstract",
+            "basis": "Clasificación por metadatos Crossref y resumen disponible; no se afirma estudio completo salvo nota expresa."
+          },
+          "limitations": {
+            "status": "recorded",
+            "basis": "No afirmar eficacia demostrada sin leer método, testbed y métricas."
+          }
+        }
+      },
+      "content_study": {
+        "status": "metadata_only",
+        "note_file": null,
+        "source_url": "https://doi.org/10.1109/icitcom66635.2025.11264937",
+        "consulted_at": "2026-12-15",
+        "document_sha256": null,
+        "license_or_access_basis": "Crossref no registra licencia abierta de versión de registro."
+      },
+      "observations": "No afirmar eficacia demostrada sin leer método, testbed y métricas.",
+      "first_seen_cycle": "cycle-0006-zero-trust-iiot",
+      "last_updated_cycle": "cycle-0006-zero-trust-iiot"
+    },
+    {
+      "id": "REF-0020",
+      "category": "cybersecurity",
+      "title": "Guide to Operational Technology (OT) Security",
+      "authors": [
+        "Keith Stouffer",
+        "Michael Pease",
+        "CheeYee Tang",
+        "Timothy Zimmerman",
+        "Victoria Pillitteri",
+        "Suzanne Lightman",
+        "Adam Hahn",
+        "Stephanie Saravia",
+        "Aslam Sherule",
+        "Michael Thompson"
+      ],
+      "year": 2023,
+      "publication_type": "special_publication_technical_guidance",
+      "publisher_or_venue": "National Institute of Standards and Technology",
+      "identifiers": {
+        "doi": "10.6028/nist.sp.800-82r3",
+        "isbn": null
+      },
+      "discovery": {
+        "source": "OpenAlex/Crossref via Open Research MCP",
+        "method": "search_academic cycle-0006 zero trust IIoT/OT/ICS",
+        "queried_at": "2026-12-15"
+      },
+      "verification": {
+        "source": "Crossref via Open Research MCP",
+        "method": "lookup_doi",
+        "queried_at": "2026-12-15",
+        "bibliographic_level": "A",
+        "existence_verified": true
+      },
+      "record_url": "https://doi.org/10.6028/nist.sp.800-82r3",
+      "open_access": {
+        "status": "free_official_publication",
+        "evidence": "Publicación oficial NIST; no se conservó PDF en este ciclo."
+      },
+      "quality_assessment": {
+        "overall_status": "authoritative_technical_guidance",
+        "basis": "Guía NIST SP 800-82 Rev. 3 para seguridad OT considerando rendimiento, confiabilidad y seguridad física.",
+        "doi_or_isbn_alone_is_quality_evidence": false,
+        "dimensions": {
+          "methodological_rigor": {
+            "status": "authoritative_technical_guidance",
+            "basis": "Guía NIST SP 800-82 Rev. 3 para seguridad OT considerando rendimiento, confiabilidad y seguridad física."
+          },
+          "currency": {
+            "status": "current",
+            "basis": "Publicado en 2023."
+          },
+          "relevance": {
+            "status": "high_for_zero_trust_iiot_ot",
+            "basis": "Relevante para Zero Trust en IIoT, OT o ICS."
+          },
+          "evidence_quality": {
+            "status": "preliminary_metadata_and_abstract",
+            "basis": "Clasificación por metadatos Crossref y resumen disponible; no se afirma estudio completo salvo nota expresa."
+          },
+          "limitations": {
+            "status": "recorded",
+            "basis": "Guía técnica autoritativa, no estándar formal ni estudio experimental; anterior a 2024 pero fuente técnica base pedida."
+          }
+        }
+      },
+      "content_study": {
+        "status": "metadata_only",
+        "note_file": null,
+        "source_url": "https://doi.org/10.6028/nist.sp.800-82r3",
+        "consulted_at": "2026-12-15",
+        "document_sha256": null,
+        "license_or_access_basis": "Publicación oficial NIST; no se conservó PDF en este ciclo."
+      },
+      "observations": "Guía técnica autoritativa, no estándar formal ni estudio experimental; anterior a 2024 pero fuente técnica base pedida.",
+      "first_seen_cycle": "cycle-0006-zero-trust-iiot",
+      "last_updated_cycle": "cycle-0006-zero-trust-iiot"
+    },
+    {
+      "id": "REF-0021",
+      "category": "cybersecurity",
+      "title": "The NIST Cybersecurity Framework (CSF) 2.0",
+      "authors": [],
+      "year": 2024,
+      "publication_type": "technical_framework_guidance",
+      "publisher_or_venue": "National Institute of Standards and Technology",
+      "identifiers": {
+        "doi": "10.6028/nist.cswp.29",
+        "isbn": null
+      },
+      "discovery": {
+        "source": "OpenAlex/Crossref via Open Research MCP",
+        "method": "search_academic cycle-0006 zero trust IIoT/OT/ICS",
+        "queried_at": "2026-12-15"
+      },
+      "verification": {
+        "source": "Crossref via Open Research MCP",
+        "method": "lookup_doi",
+        "queried_at": "2026-12-15",
+        "bibliographic_level": "A",
+        "existence_verified": true
+      },
+      "record_url": "https://doi.org/10.6028/nist.cswp.29",
+      "open_access": {
+        "status": "free_official_publication",
+        "evidence": "Publicación oficial NIST; no se conservó PDF en este ciclo."
+      },
+      "quality_assessment": {
+        "overall_status": "authoritative_technical_guidance",
+        "basis": "Marco NIST CSF 2.0 para gestionar riesgos de ciberseguridad, verificado por Crossref.",
+        "doi_or_isbn_alone_is_quality_evidence": false,
+        "dimensions": {
+          "methodological_rigor": {
+            "status": "authoritative_technical_guidance",
+            "basis": "Marco NIST CSF 2.0 para gestionar riesgos de ciberseguridad, verificado por Crossref."
+          },
+          "currency": {
+            "status": "current",
+            "basis": "Publicado en 2024."
+          },
+          "relevance": {
+            "status": "high_for_zero_trust_iiot_ot",
+            "basis": "Relevante para Zero Trust en IIoT, OT o ICS."
+          },
+          "evidence_quality": {
+            "status": "preliminary_metadata_and_abstract",
+            "basis": "Clasificación por metadatos Crossref y resumen disponible; no se afirma estudio completo salvo nota expresa."
+          },
+          "limitations": {
+            "status": "recorded",
+            "basis": "Marco de gestión, no arquitectura Zero Trust ni evidencia experimental OT."
+          }
+        }
+      },
+      "content_study": {
+        "status": "metadata_only",
+        "note_file": null,
+        "source_url": "https://doi.org/10.6028/nist.cswp.29",
+        "consulted_at": "2026-12-15",
+        "document_sha256": null,
+        "license_or_access_basis": "Publicación oficial NIST; no se conservó PDF en este ciclo."
+      },
+      "observations": "Marco de gestión, no arquitectura Zero Trust ni evidencia experimental OT.",
+      "first_seen_cycle": "cycle-0006-zero-trust-iiot",
+      "last_updated_cycle": "cycle-0006-zero-trust-iiot"
     }
   ]
 }

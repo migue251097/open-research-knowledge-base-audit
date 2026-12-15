@@ -46,3 +46,11 @@
 - Se corrigió el registro de `cycle-0004-corrections-v2.2`: referencias modificadas REF-0005 y REF-0006, con lista explícita de archivos modificados frente a v2.1.
 - Archivos modificados en este cierre: `history/cycles.json`, `history/cycles.md` y `reference-schema.json`.
 - No se modificó contenido académico, documentos PDF ni evidencia raw.
+
+
+## cycle-0006-zero-trust-iiot — ampliación Zero Trust IIoT/OT, 2026-12-15
+
+- No fue un ciclo automático ni programado. Base canónica: GitHub commit `b811fb05693902c52eb5c6a4c92ddff2e68dde8f`; no se usó el ZIP de Drive ni se modificaron ciclos anteriores.
+- REF-0006: estudio detallado de secciones 4.1-4.4, Figuras 3-14 y Tabla 1, con limitaciones persistentes registradas en su nota.
+- Referencias agregadas: REF-0013 a REF-0021, con DOI verificados por Crossref y clasificación de evidencia separada.
+- Evidencia MCP conservada en `raw/cycle-0006/` con manifiesto y SHA-256.

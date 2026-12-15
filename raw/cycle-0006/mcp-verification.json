@@ -1,0 +1,92 @@
+[
+  {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"title\": \"A Zero Trust Architecture for Critical Operational Technology Systems\",\n  \"authors\": [\n    \"Meng Wee Song\",\n    \"Thuy Nguyen\",\n    \"Cynthia Irvine\"\n  ],\n  \"published\": {\n    \"date-parts\": [\n      [\n        2025\n      ]\n    ]\n  },\n  \"publisher\": \"Hawaii International Conference on System Sciences\",\n  \"container\": \"Proceedings of the Annual Hawaii International Conference on System Sciences\",\n  \"type\": \"proceedings-article\",\n  \"doi\": \"10.24251/hicss.2025.849\",\n  \"url\": \"https://doi.org/10.24251/hicss.2025.849\",\n  \"abstract\": null,\n  \"license\": []\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"title\": \"Advancing Zero Trust Security in Industrial IoT (IIoT): A Machine Learning Perspective\",\n  \"authors\": [\n    \"Sanjana Shah\",\n    \"Gurmeet Chohan\",\n    \"Sabiya Masthanali\",\n    \"Syed Muhammad Danish\",\n    \"Yazan Otoum\"\n  ],\n  \"published\": {\n    \"date-parts\": [\n      [\n        2025,\n        6,\n        25\n      ]\n    ]\n  },\n  \"publisher\": \"IEEE\",\n  \"container\": \"2025 IEEE/ACIS 29th International Conference on Software Engineering, Artificial Intelligence, Networking and Parallel/Distributed Computing (SNPD)\",\n  \"type\": \"proceedings-article\",\n  \"doi\": \"10.1109/snpd65828.2025.11254972\",\n  \"url\": \"https://doi.org/10.1109/snpd65828.2025.11254972\",\n  \"abstract\": null,\n  \"license\": [\n    {\n      \"start\": {\n        \"date-parts\": [\n          [\n            2025,\n            6,\n            25\n          ]\n        ],\n        \"date-time\": \"2025-06-25T00:00:00Z\",\n        \"timestamp\": 1750809600000\n      },\n      \"content-version\": \"stm-asf\",\n      \"delay-in-days\": 0,\n      \"URL\": \"https://doi.org/10.15223/policy-029\"\n    },\n    {\n      \"start\": {\n        \"date-parts\": [\n          [\n            2025,\n            6,\n            25\n          ]\n        ],\n        \"date-time\": \"2025-06-25T00:00:00Z\",\n        \"timestamp\": 1750809600000\n      },\n      \"content-version\": \"stm-asf\",\n      \"delay-in-days\": 0,\n      \"URL\": \"https://doi.org/10.15223/policy-037\"\n    }\n  ]\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"title\": \"On Using Zero Trust to Securing Industrial Control Systems in the Power Systems Industry\",\n  \"authors\": [\n    \"Abdallah Farraj\"\n  ],\n  \"published\": {\n    \"date-parts\": [\n      [\n        2025,\n        2,\n        10\n      ]\n    ]\n  },\n  \"publisher\": \"IEEE\",\n  \"container\": \"2025 IEEE Texas Power and Energy Conference (TPEC)\",\n  \"type\": \"proceedings-article\",\n  \"doi\": \"10.1109/tpec63981.2025.10906998\",\n  \"url\": \"https://doi.org/10.1109/tpec63981.2025.10906998\",\n  \"abstract\": null,\n  \"license\": [\n    {\n      \"start\": {\n        \"date-parts\": [\n          [\n            2025,\n            2,\n            10\n          ]\n        ],\n        \"date-time\": \"2025-02-10T00:00:00Z\",\n        \"timestamp\": 1739145600000\n      },\n      \"content-version\": \"stm-asf\",\n      \"delay-in-days\": 0,\n      \"URL\": \"https://doi.org/10.15223/policy-029\"\n    },\n    {\n      \"start\": {\n        \"date-parts\": [\n          [\n            2025,\n            2,\n            10\n          ]\n        ],\n        \"date-time\": \"2025-02-10T00:00:00Z\",\n        \"timestamp\": 1739145600000\n      },\n      \"content-version\": \"stm-asf\",\n      \"delay-in-days\": 0,\n      \"URL\": \"https://doi.org/10.15223/policy-037\"\n    }\n  ]\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"title\": \"Securing Industrial IoT with Zero Trust: A Framework for Critical Infrastructure\",\n  \"authors\": [\n    \"Lalit Kumar\",\n    \"Kiran Singh Sisodiya Bais\",\n    \"Suman Lata\"\n  ],\n  \"published\": {\n    \"date-parts\": [\n      [\n        2025,\n        7,\n        4\n      ]\n    ]\n  },\n  \"publisher\": \"IEEE\",\n  \"container\": \"2025 International Conference on Information, Implementation, and Innovation in Technology (I2ITCON)\",\n  \"type\": \"proceedings-article\",\n  \"doi\": \"10.1109/i2itcon65200.2025.11210610\",\n  \"url\": \"https://doi.org/10.1109/i2itcon65200.2025.11210610\",\n  \"abstract\": null,\n  \"license\": [\n    {\n      \"start\": {\n        \"date-parts\": [\n          [\n            2025,\n            7,\n            4\n          ]\n        ],\n        \"date-time\": \"2025-07-04T00:00:00Z\",\n        \"timestamp\": 1751587200000\n      },\n      \"content-version\": \"stm-asf\",\n      \"delay-in-days\": 0,\n      \"URL\": \"https://doi.org/10.15223/policy-029\"\n    },\n    {\n      \"start\": {\n        \"date-parts\": [\n          [\n            2025,\n            7,\n            4\n          ]\n        ],\n        \"date-time\": \"2025-07-04T00:00:00Z\",\n        \"timestamp\": 1751587200000\n      },\n      \"content-version\": \"stm-asf\",\n      \"delay-in-days\": 0,\n      \"URL\": \"https://doi.org/10.15223/policy-037\"\n    }\n  ]\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"title\": \"Zero Trust Architecture: A Systematic Literature Review\",\n  \"authors\": [\n    \"Muhammad Liman Gambo\",\n    \"Ahmad Almulhem\"\n  ],\n  \"published\": {\n    \"date-parts\": [\n      [\n        2025,\n        11,\n        13\n      ]\n    ]\n  },\n  \"publisher\": \"Springer Science and Business Media LLC\",\n  \"container\": \"Journal of Network and Systems Management\",\n  \"type\": \"journal-article\",\n  \"doi\": \"10.1007/s10922-025-09998-x\",\n  \"url\": \"https://doi.org/10.1007/s10922-025-09998-x\",\n  \"abstract\": null,\n  \"license\": [\n    {\n      \"start\": {\n        \"date-parts\": [\n          [\n            2025,\n            11,\n            13\n          ]\n        ],\n        \"date-time\": \"2025-11-13T00:00:00Z\",\n        \"timestamp\": 1762992000000\n      },\n      \"content-version\": \"tdm\",\n      \"delay-in-days\": 0,\n      \"URL\": \"https://www.springernature.com/gp/researchers/text-and-data-mining\"\n    },\n    {\n      \"start\": {\n        \"date-parts\": [\n          [\n            2025,\n            11,\n            13\n          ]\n        ],\n        \"date-time\": \"2025-11-13T00:00:00Z\",\n        \"timestamp\": 1762992000000\n      },\n      \"content-version\": \"vor\",\n      \"delay-in-days\": 0,\n      \"URL\": \"https://www.springernature.com/gp/researchers/text-and-data-mining\"\n    }\n  ]\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"title\": \"A Review and Comparative Analysis of Relevant Approaches of Zero Trust Network Model\",\n  \"authors\": [\n    \"Poonam Dhiman\",\n    \"Neha Saini\",\n    \"Yonis Gulzar\",\n    \"Sherzod Turaev\",\n    \"Amandeep Kaur\",\n    \"Khair Ul Nisa\",\n    \"Yasir Hamid\"\n  ],\n  \"published\": {\n    \"date-parts\": [\n      [\n        2024,\n        2,\n        19\n      ]\n    ]\n  },\n  \"publisher\": \"MDPI AG\",\n  \"container\": \"Sensors\",\n  \"type\": \"journal-article\",\n  \"doi\": \"10.3390/s24041328\",\n  \"url\": \"https://doi.org/10.3390/s24041328\",\n  \"abstract\": \"The Zero Trust safety architecture emerged as an intriguing approach for overcoming the shortcomings of standard network security solutions. This extensive survey study provides a meticulous explanation of the underlying principles of Zero Trust, as well as an assessment of the many strategies and possibilities for effective implementation. The survey begins by examining the role of authentication and access control within Zero Trust Architectures, and subsequently investigates innovative authentication, as well as access control solutions across different scenarios. It more deeply explores traditional techniques for encryption, micro-segmentation, and security automation, emphasizing their importance in achieving a secure Zero Trust environment. Zero Trust Architecture is explained in brief, along with the Taxonomy of Zero Trust Network Features. This review article provides useful insights into the Zero Trust paradigm, its approaches, problems, and future research objectives for scholars, practitioners, and policymakers. This survey contributes to the growth and implementation of secure network architectures in critical infrastructures by developing a deeper knowledge of Zero Trust.\",\n  \"license\": [\n    {\n      \"start\": {\n        \"date-parts\": [\n          [\n            2024,\n            2,\n            19\n          ]\n        ],\n        \"date-time\": \"2024-02-19T00:00:00Z\",\n        \"timestamp\": 1708300800000\n      },\n      \"content-version\": \"vor\",\n      \"delay-in-days\": 0,\n      \"URL\": \"https://creativecommons.org/licenses/by/4.0/\"\n    }\n  ]\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"title\": \"Guide to Operational Technology (OT) security\",\n  \"authors\": [\n    \"Keith Stouffer\",\n    \"Michael Pease\",\n    \"CheeYee Tang\",\n    \"Timothy Zimmerman\",\n    \"Victoria Pillitteri\",\n    \"Suzanne Lightman\",\n    \"Adam Hahn\",\n    \"Stephanie Saravia\",\n    \"Aslam Sherule\",\n    \"Michael Thompson\"\n  ],\n  \"published\": {\n    \"date-parts\": [\n      [\n        2023,\n        9,\n        28\n      ]\n    ]\n  },\n  \"publisher\": \"National Institute of Standards and Technology (U.S.)\",\n  \"container\": null,\n  \"type\": \"report\",\n  \"doi\": \"10.6028/nist.sp.800-82r3\",\n  \"url\": \"https://doi.org/10.6028/nist.sp.800-82r3\",\n  \"abstract\": \"This document provides guidance on how to secure operational technology (OT) while addressing their unique performance, reliability, and safety requirements. OT encompasses a broad range of programmable systems and devices that interact with the physical environment (or manage devices that interact with the physical environment). These systems and devices detect or cause a direct change through the monitoring and/or control of devices, processes, and events. Examples include industrial control systems, building automation systems, transportation systems, physical access control systems, physical environment monitoring systems, and physical environment measurement systems. The document provides an overview of OT and typical system topologies, identifies common threats and vulnerabilities to these systems, and provides recommended security countermeasures to mitigate the associated risks.\",\n  \"license\": []\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"title\": \"The NIST Cybersecurity Framework (CSF) 2.0\",\n  \"authors\": [],\n  \"published\": {\n    \"date-parts\": [\n      [\n        2024,\n        2,\n        26\n      ]\n    ]\n  },\n  \"publisher\": \"National Institute of Standards and Technology\",\n  \"container\": null,\n  \"type\": \"report\",\n  \"doi\": \"10.6028/nist.cswp.29\",\n  \"url\": \"https://doi.org/10.6028/nist.cswp.29\",\n  \"abstract\": \"The NIST Cybersecurity Framework (CSF) 2.0 provides guidance to industry, government agencies, and other organizations to manage cybersecurity risks. It offers a taxonomy of high-level cybersecurity outcomes that can be used by any organization — regardless of its size, sector, or maturity — to better understand, assess, prioritize, and communicate its cybersecurity efforts. The CSF does not prescribe how outcomes should be achieved. Rather, it links to resources that provide additional guidance on practices and controls that could be used to achieve those outcomes. This document explains CSF 2.0 and its components and describes some of the many ways that it can be used.\",\n  \"license\": []\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"title\": \"Securing Industrial IoT Device through Trusted Remote Attestation (TRA) to align with Zero Trust Principle\",\n  \"authors\": [\n    \"Alan Budiyanto\",\n    \"Muhammad Salman\"\n  ],\n  \"published\": {\n    \"date-parts\": [\n      [\n        2025,\n        8,\n        6\n      ]\n    ]\n  },\n  \"publisher\": \"IEEE\",\n  \"container\": \"2025 International Conference on Information Technology and Computing (ICITCOM)\",\n  \"type\": \"proceedings-article\",\n  \"doi\": \"10.1109/icitcom66635.2025.11264937\",\n  \"url\": \"https://doi.org/10.1109/icitcom66635.2025.11264937\",\n  \"abstract\": null,\n  \"license\": [\n    {\n      \"start\": {\n        \"date-parts\": [\n          [\n            2025,\n            8,\n            6\n          ]\n        ],\n        \"date-time\": \"2025-08-06T00:00:00Z\",\n        \"timestamp\": 1754438400000\n      },\n      \"content-version\": \"stm-asf\",\n      \"delay-in-days\": 0,\n      \"URL\": \"https://doi.org/10.15223/policy-029\"\n    },\n    {\n      \"start\": {\n        \"date-parts\": [\n          [\n            2025,\n            8,\n            6\n          ]\n        ],\n        \"date-time\": \"2025-08-06T00:00:00Z\",\n        \"timestamp\": 1754438400000\n      },\n      \"content-version\": \"stm-asf\",\n      \"delay-in-days\": 0,\n      \"URL\": \"https://doi.org/10.15223/policy-037\"\n    }\n  ]\n}"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"title\": \"ZT-IIoT: An integration-centric zero trust architecture for secure IT/OT convergence in industrial information systems\",\n  \"authors\": [\n    \"Uras Panahi\"\n  ],\n  \"published\": {\n    \"date-parts\": [\n      [\n        2026,\n        12\n      ]\n    ]\n  },\n  \"publisher\": \"Elsevier BV\",\n  \"container\": \"International Journal of Critical Infrastructure Protection\",\n  \"type\": \"journal-article\",\n  \"doi\": \"10.1016/j.ijcip.2026.100917\",\n  \"url\": \"https://doi.org/10.1016/j.ijcip.2026.100917\",\n  \"abstract\": null,\n  \"license\": [\n    {\n      \"start\": {\n        \"date-parts\": [\n          [\n            2026,\n            12,\n            1\n          ]\n        ],\n        \"date-time\": \"2026-12-01T00:00:00Z\",\n        \"timestamp\": 1796083200000\n      },\n      \"content-version\": \"tdm\",\n      \"delay-in-days\": 0,\n      \"URL\": \"https://www.elsevier.com/tdm/userlicense/1.0/\"\n    },\n    {\n      \"start\": {\n        \"date-parts\": [\n          [\n            2026,\n            12,\n            1\n          ]\n        ],\n        \"date-time\": \"2026-12-01T00:00:00Z\",\n        \"timestamp\": 1796083200000\n      },\n      \"content-version\": \"tdm\",\n      \"delay-in-days\": 0,\n      \"URL\": \"https://www.elsevier.com/legal/tdmrep-license\"\n    },\n    {\n      \"start\": {\n        \"date-parts\": [\n          [\n            2026,\n            12,\n            1\n          ]\n        ],\n        \"date-time\": \"2026-12-01T00:00:00Z\",\n        \"timestamp\": 1796083200000\n      },\n      \"content-version\": \"stm-asf\",\n      \"delay-in-days\": 0,\n      \"URL\": \"https://doi.org/10.15223/policy-017\"\n    },\n    {\n      \"start\": {\n        \"date-parts\": [\n          [\n            2026,\n            12,\n            1\n          ]\n        ],\n        \"date-time\": \"2026-12-01T00:00:00Z\",\n        \"timestamp\": 1796083200000\n      },\n      \"content-version\": \"stm-asf\",\n      \"delay-in-days\": 0,\n      \"URL\": \"https://doi.org/10.15223/policy-037\"\n    },\n    {\n      \"start\": {\n        \"date-parts\": [\n          [\n            2026,\n            12,\n            1\n          ]\n        ],\n        \"date-time\": \"2026-12-01T00:00:00Z\",\n        \"timestamp\": 1796083200000\n      },\n      \"content-version\": \"stm-asf\",\n      \"delay-in-days\": 0,\n      \"URL\": \"https://doi.org/10.15223/policy-012\"\n    }\n  ]\n}"
+      }
+    ],
+    "isError": false
+  }
+]

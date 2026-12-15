@@ -27,3 +27,12 @@ Actualizado: 2026-12-15.
 3. `distributed systems textbook` y `database system concepts`, verificando ediciones por ISBN.
 4. `quantum error correction` acotado a revisiones con DOI de revista, descartando preprints sin citas para la colección principal.
 5. `CRISPR Cas9 review Nature` o equivalente, verificando DOI antes de promover el candidato actual.
+
+
+## cycle-0006 Zero Trust IIoT/OT
+
+- La búsqueda desde 2024 devolvió muchos preprints, capítulos y trabajos de baja señal junto a conferencias IEEE/HICSS y revisiones. Se promovieron solo DOI verificados por Crossref y se dejó clasificación provisional cuando no hubo resumen o texto completo.
+- REF-0014 y REF-0016 carecen de resumen en Crossref: no se afirma que sean experimentales.
+- REF-0019 menciona implementación práctica en resumen institucional, pero falta verificar testbed y métricas en texto completo.
+- Persiste escasez de evidencia en planta industrial real; REF-0006 es testbed emulado/cloud y REF-0013 es caso OT acotado.
+- Falta incorporar y estudiar en detalle ISA/IEC 62443, CISA Zero Trust Maturity Model y guías sectoriales, con identificadores y acceso legal verificados.

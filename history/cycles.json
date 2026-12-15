@@ -137,6 +137,54 @@
         "history/cycles.json",
         "history/cycles.md"
       ]
+    },
+    {
+      "id": "cycle-0006-zero-trust-iiot",
+      "date": "2026-12-15",
+      "type": "research_expansion",
+      "automatic": false,
+      "base_commit": "b811fb05693902c52eb5c6a4c92ddff2e68dde8f",
+      "added_reference_ids": [
+        "REF-0013",
+        "REF-0014",
+        "REF-0015",
+        "REF-0016",
+        "REF-0017",
+        "REF-0018",
+        "REF-0019",
+        "REF-0020",
+        "REF-0021"
+      ],
+      "modified_reference_ids": [
+        "REF-0006"
+      ],
+      "modified_files": [
+        "bibliography.md",
+        "gaps-and-discrepancies.md",
+        "history/cycles.json",
+        "history/cycles.md",
+        "notes/REF-0006-flexible-zero-trust-iiot.md",
+        "raw/cycle-0006/manifest.json",
+        "raw/cycle-0006/mcp-searches.json",
+        "raw/cycle-0006/mcp-verification.json",
+        "references.json"
+      ],
+      "duplicates_or_problems": [
+        "Resultados 2024+ con preprints y baja señal descartados para colección principal",
+        "REF-0014 y REF-0016 sin resumen Crossref; clasificación provisional"
+      ],
+      "discarded_or_not_promoted": [
+        {
+          "topic": "Preprints Zenodo/SSRN y capítulos sin evaluación suficiente",
+          "reason": "No promovidos a referencias principales en este ciclo"
+        }
+      ],
+      "evidence": [
+        "raw/cycle-0006/mcp-searches.json",
+        "raw/cycle-0006/mcp-verification.json",
+        "raw/cycle-0006/manifest.json",
+        "notes/REF-0006-flexible-zero-trust-iiot.md"
+      ]
     }
   ]
 }

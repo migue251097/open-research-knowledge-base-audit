@@ -27,3 +27,18 @@ Fecha de verificación: 2026-12-15. Nivel A significa existencia e identidad bib
 
 - Arif Nur Muhammad Ansori et al., “Application of CRISPR-Cas9 genome editing technology in various fields: A review”, 2023. DOI informado por OpenAlex: `10.52225/narra.v3i2.184`. Nivel B: falta verificar el DOI con Crossref y evaluar si es la mejor revisión para la base.
 - Los resultados iniciales sobre corrección cuántica de errores incluyeron preprints y revisiones con cero citas. Quedan como candidatos de nivel C hasta identificar una revisión en revista o fuente institucional sólida y verificar su DOI.
+
+
+## Zero Trust en IIoT/OT — cycle-0006 (2026-12-15)
+
+Base canónica: GitHub `open-research-knowledge-base-audit`, commit `b811fb05693902c52eb5c6a4c92ddff2e68dde8f`. Clasificación de evidencia separada de existencia bibliográfica.
+
+- REF-0013 — Song, Nguyen e Irvine, “A Zero Trust Architecture for Critical Operational Technology Systems”, HICSS 2025. DOI `10.24251/hicss.2025.849`. **Estudio de caso/evaluación** en OT de tratamiento de agua.
+- REF-0014 — Shah et al., “Advancing Zero Trust Security in Industrial IoT (IIoT): A Machine Learning Perspective”, SNPD 2025. DOI `10.1109/snpd65828.2025.11254972`. **Perspectiva/conceptual provisional**; sin resumen Crossref.
+- REF-0015 — Farraj, “On Using Zero Trust to Securing Industrial Control Systems in the Power Systems Industry”, TPEC 2025. DOI `10.1109/tpec63981.2025.10906998`. **Overview conceptual**.
+- REF-0016 — Kumar, Bais y Lata, “Securing Industrial IoT with Zero Trust: A Framework for Critical Infrastructure”, I2ITCON 2025. DOI `10.1109/i2itcon65200.2025.11210610`. **Framework conceptual provisional**.
+- REF-0017 — Gambo y Almulhem, “Zero Trust Architecture: A Systematic Literature Review”, 2025. DOI `10.1007/s10922-025-09998-x`. **Revisión sistemática**.
+- REF-0018 — Dhiman et al., “A Review and Comparative Analysis of Relevant Approaches of Zero Trust Network Model”, *Sensors*, 2024. DOI `10.3390/s24041328`. **Revisión comparativa** CC BY 4.0.
+- REF-0019 — Budiyanto y Salman, “Securing Industrial IoT Device through Trusted Remote Attestation (TRA) to align with Zero Trust Principle”, ICITCOM 2025. DOI `10.1109/icitcom66635.2025.11264937`. **Implementación discutida, clasificación provisional**.
+- REF-0020 — NIST SP 800-82 Rev. 3, *Guide to Operational Technology (OT) Security*, 2023. DOI `10.6028/nist.sp.800-82r3`. **Guía técnica autoritativa**.
+- REF-0021 — NIST CSF 2.0, 2024. DOI `10.6028/nist.cswp.29`. **Marco técnico de gestión**.
